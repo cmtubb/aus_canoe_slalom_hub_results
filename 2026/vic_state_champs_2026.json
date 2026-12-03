@@ -1,0 +1,2047 @@
+{
+  "id": "vic_state_champs_2026",
+  "venue": "Eildon",
+  "format": "heats_finals",
+  "source": "2026_Vic_Champs_Goulburn_River_Nov_28-29.pdf",
+  "classes": {
+    "C1M": [
+      {
+        "bib": 12,
+        "firstname": "Nick",
+        "surname": "HARRIS",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U14",
+        "heats": [
+          {
+            "time": 92.71,
+            "penalty": 2
+          },
+          {
+            "time": 90.15,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 100.44,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 13,
+        "firstname": "Alex",
+        "surname": "XU",
+        "club": "FCC",
+        "state": "VIC",
+        "age_category": "U14",
+        "heats": [
+          {
+            "time": 91.83,
+            "penalty": 4
+          },
+          {
+            "time": 89.06,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 95.68,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 18,
+        "firstname": "Louis",
+        "surname": "KUEK",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 97.22,
+            "penalty": 6
+          },
+          {
+            "time": 83.31,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 90.69,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 21,
+        "firstname": "Tom",
+        "surname": "BILLAUT",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 83.61,
+            "penalty": 56
+          },
+          {
+            "time": 83.68,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 92.1,
+          "penalty": 50
+        }
+      },
+      {
+        "bib": 15,
+        "firstname": "Daniel",
+        "surname": "ELLUL",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 90.29,
+            "penalty": 0
+          },
+          {
+            "time": 88.74,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 95.36,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 9,
+        "firstname": "Sam",
+        "surname": "LINDUS",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 90.13,
+            "penalty": 0
+          },
+          {
+            "time": 88.51,
+            "penalty": 52
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 102.64,
+          "penalty": 4
+        }
+      },
+      {
+        "bib": 6,
+        "firstname": "Ari",
+        "surname": "DAVEY",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 94.44,
+            "penalty": 100
+          },
+          {
+            "time": 94.24,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 103.08,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 14,
+        "firstname": "Joshua",
+        "surname": "FAIRBANK",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 95.89,
+            "penalty": 2
+          },
+          {
+            "time": 93.59,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 101.61,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 7,
+        "firstname": "Leith",
+        "surname": "WAKEFIELD",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 100.13,
+            "penalty": 2
+          },
+          {
+            "time": 96.21,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 110.73,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 20,
+        "firstname": "Alexander",
+        "surname": "REDLICH",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U18",
+        "heats": [
+          {
+            "time": 80.29,
+            "penalty": 2
+          },
+          {
+            "time": 78.03,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 83.77,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 19,
+        "firstname": "Zack",
+        "surname": "KYSELA",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U18",
+        "heats": [
+          {
+            "time": 80.98,
+            "penalty": 2
+          },
+          {
+            "time": 79.58,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 87.97,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 24,
+        "firstname": "Ben",
+        "surname": "ROSS",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 71.89,
+            "penalty": 2
+          },
+          {
+            "time": 71.11,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 77.42,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 23,
+        "firstname": "Mark",
+        "surname": "CROSBEE",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 75.39,
+            "penalty": 0
+          },
+          {
+            "time": 73.62,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 81.04,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 22,
+        "firstname": "Archie",
+        "surname": "NELSON",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 76.02,
+            "penalty": 4
+          },
+          {
+            "time": 76.83,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 82.8,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 16,
+        "firstname": "Oscar",
+        "surname": "CAPES",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 92.83,
+            "penalty": 2
+          },
+          {
+            "time": 87.84,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 98.29,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 26,
+        "firstname": "Tristan",
+        "surname": "CARTER",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Open",
+        "heats": [
+          {
+            "time": 72.48,
+            "penalty": 2
+          },
+          {
+            "time": 71.22,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 77.9,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 25,
+        "firstname": "Anton",
+        "surname": "KING",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Veterans",
+        "heats": [
+          {
+            "time": 134.28,
+            "penalty": 102
+          },
+          {
+            "time": 127.4,
+            "penalty": 152
+          }
+        ],
+        "final": {
+          "name": "B",
+          "status": "DNS"
+        }
+      },
+      {
+        "bib": 11,
+        "firstname": "Michael",
+        "surname": "LAU GOOEY",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Vintage",
+        "heats": [
+          {
+            "time": 101.39,
+            "penalty": 2
+          },
+          {
+            "time": 98.09,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "B",
+          "status": "DNS"
+        }
+      },
+      {
+        "bib": 10,
+        "firstname": "Robert",
+        "surname": "MCCONNELL",
+        "club": "ECC",
+        "state": "VIC",
+        "age_category": "Legends",
+        "heats": [
+          {
+            "time": 104.86,
+            "penalty": 4
+          },
+          {
+            "time": 101.16,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "B",
+          "status": "DNS"
+        }
+      },
+      {
+        "bib": 8,
+        "firstname": "Josh",
+        "surname": "FRASER",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "status": "DNS"
+          },
+          {
+            "status": "DNS"
+          }
+        ],
+        "final": null
+      },
+      {
+        "bib": 17,
+        "firstname": "Roland",
+        "surname": "HEMER",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "status": "DNS"
+          },
+          {
+            "status": "DNS"
+          }
+        ],
+        "final": null
+      }
+    ],
+    "K1M": [
+      {
+        "bib": 60,
+        "firstname": "Julian",
+        "surname": "PATRICK",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U12",
+        "heats": [
+          {
+            "time": 130.71,
+            "penalty": 2
+          },
+          {
+            "time": 119.46,
+            "penalty": 0
+          }
+        ],
+        "final": null
+      },
+      {
+        "bib": 59,
+        "firstname": "Patrick",
+        "surname": "XU",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U12",
+        "heats": [
+          {
+            "time": 139.46,
+            "penalty": 8
+          },
+          {
+            "time": 129.38,
+            "penalty": 52
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 134.62,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 61,
+        "firstname": "Otis",
+        "surname": "HAMMOND",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U14",
+        "heats": [
+          {
+            "time": 125.48,
+            "penalty": 8
+          },
+          {
+            "time": 120.36,
+            "penalty": 6
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 130.3,
+          "penalty": 4
+        }
+      },
+      {
+        "bib": 64,
+        "firstname": "Alex",
+        "surname": "XU",
+        "club": "FCC",
+        "state": "VIC",
+        "age_category": "U14",
+        "heats": [
+          {
+            "time": 76.52,
+            "penalty": 0
+          },
+          {
+            "time": 75.72,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 83.58,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 63,
+        "firstname": "Nick",
+        "surname": "HARRIS",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U14",
+        "heats": [
+          {
+            "time": 85.59,
+            "penalty": 0
+          },
+          {
+            "time": 88.43,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 92.62,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 62,
+        "firstname": "Ned",
+        "surname": "MIDDLETON",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U14",
+        "heats": [
+          {
+            "time": 97.97,
+            "penalty": 4
+          },
+          {
+            "time": 94.25,
+            "penalty": 6
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 100.88,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 66,
+        "firstname": "Oliver",
+        "surname": "THACKWRAY",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U14",
+        "heats": [
+          {
+            "time": 98.39,
+            "penalty": 8
+          },
+          {
+            "time": 102.14,
+            "penalty": 8
+          }
+        ],
+        "final": {
+          "name": "B",
+          "status": "DNS"
+        }
+      },
+      {
+        "bib": 65,
+        "firstname": "Elliot",
+        "surname": "HORAN",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U14",
+        "heats": [
+          {
+            "time": 103.39,
+            "penalty": 58
+          },
+          {
+            "time": 105.14,
+            "penalty": 10
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 106.43,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 73,
+        "firstname": "Louis",
+        "surname": "KUEK",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 75.22,
+            "penalty": 0
+          },
+          {
+            "time": 73.54,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 79.42,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 81,
+        "firstname": "Tom",
+        "surname": "BILLAUT",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 75.86,
+            "penalty": 0
+          },
+          {
+            "time": 74.76,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 81.62,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 69,
+        "firstname": "Daniel",
+        "surname": "ELLUL",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 78.54,
+            "penalty": 0
+          },
+          {
+            "time": 76.08,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 83.54,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 86,
+        "firstname": "Ari",
+        "surname": "DAVEY",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 77.93,
+            "penalty": 2
+          },
+          {
+            "time": 77.85,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 86.75,
+          "penalty": 50
+        }
+      },
+      {
+        "bib": 49,
+        "firstname": "Sam",
+        "surname": "LINDUS",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 79.57,
+            "penalty": 4
+          },
+          {
+            "time": 78.1,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 87.29,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 87,
+        "firstname": "Dave",
+        "surname": "LINDUS",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 76.11,
+            "penalty": 2
+          },
+          {
+            "time": 76.69,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 86.74,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 68,
+        "firstname": "Joshua",
+        "surname": "FAIRBANK",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 81.22,
+            "penalty": 4
+          },
+          {
+            "time": 81.67,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 88.59,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 67,
+        "firstname": "Kingston",
+        "surname": "STODDART",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 90.62,
+            "penalty": 2
+          },
+          {
+            "time": 88.97,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 98.34,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 70,
+        "firstname": "Andre",
+        "surname": "GARFI",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 90.42,
+            "penalty": 6
+          },
+          {
+            "time": 91.66,
+            "penalty": 6
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 108.03,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 71,
+        "firstname": "Xander",
+        "surname": "BELL",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 91.77,
+            "penalty": 8
+          },
+          {
+            "time": 91.2,
+            "penalty": 12
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 98.92,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 80,
+        "firstname": "Zack",
+        "surname": "KYSELA",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U18",
+        "heats": [
+          {
+            "time": 71.68,
+            "penalty": 0
+          },
+          {
+            "time": 73.12,
+            "penalty": 6
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 78.4,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 79,
+        "firstname": "Alexander",
+        "surname": "ELLUL",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U18",
+        "heats": [
+          {
+            "time": 77.07,
+            "penalty": 2
+          },
+          {
+            "time": 84.75,
+            "penalty": 52
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 88.66,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 46,
+        "firstname": "Maximus",
+        "surname": "KARAMZALIS",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U18",
+        "heats": [
+          {
+            "time": 82.99,
+            "penalty": 0
+          },
+          {
+            "time": 82.84,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 87.88,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 77,
+        "firstname": "Ben",
+        "surname": "ROSS",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 67.16,
+            "penalty": 2
+          },
+          {
+            "time": 67.38,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 73.31,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 82,
+        "firstname": "Mark",
+        "surname": "CROSBEE",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 66.45,
+            "penalty": 2
+          },
+          {
+            "time": 67.22,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 73.97,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 83,
+        "firstname": "Riley",
+        "surname": "GALEA",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 68.67,
+            "penalty": 0
+          },
+          {
+            "time": 68.75,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 72.62,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 75,
+        "firstname": "Luca",
+        "surname": "FAELIS",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 77.27,
+            "penalty": 2
+          },
+          {
+            "time": 77.57,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 88.21,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 48,
+        "firstname": "Josh",
+        "surname": "FRASER",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 74.04,
+            "penalty": 52
+          },
+          {
+            "time": 81.54,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "B",
+          "status": "DNS"
+        }
+      },
+      {
+        "bib": 74,
+        "firstname": "Oscar",
+        "surname": "CAPES",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 87.98,
+            "penalty": 0
+          },
+          {
+            "time": 101.66,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 98.88,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 78,
+        "firstname": "Archie",
+        "surname": "NELSON",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 73.5,
+            "penalty": 52
+          },
+          {
+            "status": "DNS"
+          }
+        ],
+        "final": {
+          "name": "B",
+          "status": "DNS"
+        }
+      },
+      {
+        "bib": 47,
+        "firstname": "Daniel",
+        "surname": "SHAMIEH",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Open",
+        "heats": [
+          {
+            "time": 81.02,
+            "penalty": 0
+          },
+          {
+            "time": 77.91,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 86.36,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 76,
+        "firstname": "Tristan",
+        "surname": "SPEED",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Open",
+        "heats": [
+          {
+            "time": 86.02,
+            "penalty": 2
+          },
+          {
+            "time": 87.93,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 95.95,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 58,
+        "firstname": "Mark",
+        "surname": "NICHOLDS",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Masters",
+        "heats": [
+          {
+            "time": 77.07,
+            "penalty": 0
+          },
+          {
+            "time": 78.36,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 84.29,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 50,
+        "firstname": "Andrew",
+        "surname": "STAMP",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Veterans",
+        "heats": [
+          {
+            "time": 74.67,
+            "penalty": 0
+          },
+          {
+            "time": 74.65,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 82.49,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 55,
+        "firstname": "Anton",
+        "surname": "KING",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Veterans",
+        "heats": [
+          {
+            "time": 74.8,
+            "penalty": 2
+          },
+          {
+            "time": 76.19,
+            "penalty": 52
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 83.38,
+          "penalty": 4
+        }
+      },
+      {
+        "bib": 56,
+        "firstname": "Ben",
+        "surname": "PATRICK",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Veterans",
+        "heats": [
+          {
+            "time": 78.62,
+            "penalty": 2
+          },
+          {
+            "time": 78.82,
+            "penalty": 0
+          }
+        ],
+        "final": null
+      },
+      {
+        "bib": 85,
+        "firstname": "Leith",
+        "surname": "WAKEFIELD",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 82.91,
+            "penalty": 2
+          },
+          {
+            "time": 82.62,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 90.63,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 57,
+        "firstname": "James",
+        "surname": "HAMMOND",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Veterans",
+        "heats": [
+          {
+            "time": 87.34,
+            "penalty": 2
+          },
+          {
+            "time": 85.36,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 96.04,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 54,
+        "firstname": "Simon",
+        "surname": "WATSON",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Veterans",
+        "heats": [
+          {
+            "time": 90.44,
+            "penalty": 4
+          },
+          {
+            "time": 90.25,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 99.14,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 52,
+        "firstname": "Robert",
+        "surname": "MCCONNELL",
+        "club": "ECC",
+        "state": "VIC",
+        "age_category": "Legends",
+        "heats": [
+          {
+            "time": 79.53,
+            "penalty": 2
+          },
+          {
+            "time": 81.43,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 88.07,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 51,
+        "firstname": "Chris",
+        "surname": "RUNTING",
+        "club": "FCC",
+        "state": "VIC",
+        "age_category": "Vintage",
+        "heats": [
+          {
+            "time": 87.0,
+            "penalty": 2
+          },
+          {
+            "time": 84.38,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 96.12,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 53,
+        "firstname": "Michael",
+        "surname": "LAU GOOEY",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Vintage",
+        "heats": [
+          {
+            "time": 108.76,
+            "penalty": 2
+          },
+          {
+            "time": 110.94,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "B",
+          "time": 111.56,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 45,
+        "firstname": "Paul",
+        "surname": "DAVEY",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Veterans",
+        "heats": [
+          {
+            "status": "DNS"
+          },
+          {
+            "status": "DNS"
+          }
+        ],
+        "final": null
+      },
+      {
+        "bib": 72,
+        "firstname": "Roland",
+        "surname": "HEMER",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "status": "DNS"
+          },
+          {
+            "status": "DNS"
+          }
+        ],
+        "final": null
+      }
+    ],
+    "C1W": [
+      {
+        "bib": 89,
+        "firstname": "Helena",
+        "surname": "DORE",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U14",
+        "heats": [
+          {
+            "time": 108.24,
+            "penalty": 0
+          },
+          {
+            "time": 108.49,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 115.54,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 91,
+        "firstname": "Lara",
+        "surname": "WYLIE",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 94.66,
+            "penalty": 2
+          },
+          {
+            "time": 94.74,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 106.28,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 94,
+        "firstname": "Madeline",
+        "surname": "BLACKLOCK",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 99.95,
+            "penalty": 0
+          },
+          {
+            "time": 102.03,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 112.2,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 93,
+        "firstname": "Stella",
+        "surname": "DAVIES",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 104.72,
+            "penalty": 8
+          },
+          {
+            "time": 98.0,
+            "penalty": 6
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 110.62,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 95,
+        "firstname": "Mia",
+        "surname": "CARMICHAEL",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 109.98,
+            "penalty": 2
+          },
+          {
+            "time": 113.79,
+            "penalty": 6
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 124.44,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 92,
+        "firstname": "Amelia",
+        "surname": "WATSON",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 111.12,
+            "penalty": 2
+          },
+          {
+            "time": 110.1,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 114.24,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 90,
+        "firstname": "Khloe",
+        "surname": "SCHWARZER",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 113.49,
+            "penalty": 8
+          },
+          {
+            "time": 111.48,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 129.38,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 88,
+        "firstname": "Lucy",
+        "surname": "CARMICHAEL",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 115.02,
+            "penalty": 4
+          },
+          {
+            "time": 118.54,
+            "penalty": 6
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 130.06,
+          "penalty": 6
+        }
+      },
+      {
+        "bib": 96,
+        "firstname": "Abigail",
+        "surname": "WATSON",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U18",
+        "heats": [
+          {
+            "time": 101.98,
+            "penalty": 4
+          },
+          {
+            "time": 102.3,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 110.72,
+          "penalty": 8
+        }
+      },
+      {
+        "bib": 97,
+        "firstname": "Sarah",
+        "surname": "CROSBEE",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 83.03,
+            "penalty": 2
+          },
+          {
+            "time": 83.76,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 93.89,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 98,
+        "firstname": "Georgie",
+        "surname": "O'CALLAGHAN",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 81.22,
+            "penalty": 52
+          },
+          {
+            "time": 82.66,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 90.9,
+          "penalty": 0
+        }
+      }
+    ],
+    "K1W": [
+      {
+        "bib": 31,
+        "firstname": "Helena",
+        "surname": "DORE",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U14",
+        "heats": [
+          {
+            "time": 106.06,
+            "penalty": 0
+          },
+          {
+            "time": 104.29,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 111.95,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 32,
+        "firstname": "Erin",
+        "surname": "GILDERDALE",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U14",
+        "heats": [
+          {
+            "time": 118.33,
+            "penalty": 2
+          },
+          {
+            "time": 113.36,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 131.54,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 35,
+        "firstname": "Lara",
+        "surname": "WYLIE",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 86.31,
+            "penalty": 6
+          },
+          {
+            "time": 84.05,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 93.9,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 37,
+        "firstname": "Stella",
+        "surname": "DAVIES",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 90.18,
+            "penalty": 4
+          },
+          {
+            "time": 91.83,
+            "penalty": 6
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 101.81,
+          "penalty": 58
+        }
+      },
+      {
+        "bib": 36,
+        "firstname": "Amelia",
+        "surname": "WATSON",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 96.73,
+            "penalty": 0
+          },
+          {
+            "time": 97.07,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 103.2,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 29,
+        "firstname": "Lucy",
+        "surname": "CARMICHAEL",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 99.43,
+            "penalty": 0
+          },
+          {
+            "time": 104.05,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 109.68,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 33,
+        "firstname": "Khloe",
+        "surname": "SCHWARZER",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 102.51,
+            "penalty": 6
+          },
+          {
+            "time": 101.94,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 111.43,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 28,
+        "firstname": "Mia",
+        "surname": "CARMICHAEL",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 109.15,
+            "penalty": 4
+          },
+          {
+            "time": 99.99,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 114.4,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 39,
+        "firstname": "Madeline",
+        "surname": "BLACKLOCK",
+        "club": "WSWC",
+        "state": "NSW",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 106.79,
+            "penalty": 52
+          },
+          {
+            "time": 100.82,
+            "penalty": 4
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 114.93,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 34,
+        "firstname": "Elodie",
+        "surname": "HAMMOND",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U16",
+        "heats": [
+          {
+            "time": 118.42,
+            "penalty": 4
+          },
+          {
+            "time": 112.28,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 128.26,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 41,
+        "firstname": "Abigail",
+        "surname": "WATSON",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U18",
+        "heats": [
+          {
+            "time": 86.13,
+            "penalty": 2
+          },
+          {
+            "time": 84.06,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 94.08,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 38,
+        "firstname": "Georgette",
+        "surname": "DOHERTY",
+        "club": "CPRT",
+        "state": "VIC",
+        "age_category": "U18",
+        "heats": [
+          {
+            "time": 130.67,
+            "penalty": 2
+          },
+          {
+            "time": 121.88,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 128.59,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 43,
+        "firstname": "Sarah",
+        "surname": "CROSBEE",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 75.07,
+            "penalty": 0
+          },
+          {
+            "time": 74.83,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 85.35,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 44,
+        "firstname": "Georgie",
+        "surname": "O'CALLAGHAN",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 75.34,
+            "penalty": 0
+          },
+          {
+            "time": 74.45,
+            "penalty": 2
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 85.77,
+          "penalty": 2
+        }
+      },
+      {
+        "bib": 42,
+        "firstname": "Ali",
+        "surname": "BERRYMAN",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "U23",
+        "heats": [
+          {
+            "time": 78.58,
+            "penalty": 4
+          },
+          {
+            "time": 77.61,
+            "penalty": 0
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 85.77,
+          "penalty": 0
+        }
+      },
+      {
+        "bib": 30,
+        "firstname": "Haz",
+        "surname": "KERBER",
+        "club": "MCC",
+        "state": "VIC",
+        "age_category": "Open",
+        "heats": [
+          {
+            "time": 139.3,
+            "penalty": 6
+          },
+          {
+            "time": 120.19,
+            "penalty": 8
+          }
+        ],
+        "final": {
+          "name": "A",
+          "time": 145.21,
+          "penalty": 2
+        }
+      }
+    ]
+  }
+}
