@@ -27,7 +27,7 @@
       "start_date": "2026-11-28",
       "end_date": "2026-11-29",
       "scaling": 1.0,
-      "results": null
+      "results": "vic_state_champs_2026.json"
     },
     {
       "id": "tas_state_champs_2026",
