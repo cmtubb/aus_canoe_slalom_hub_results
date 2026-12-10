@@ -169,6 +169,10 @@ def load_race_rankings(series_dir, race_info, overrides):
     with open(os.path.join(series_dir, race_info["results"]), "rt") as fed:
         race = json.load(fed)
 
+    problems = ranking.check_race(race)
+    if problems:
+        raise ValueError(f"Race results file '{race_info['results']}' has problems:\n  " + "\n  ".join(problems))
+
     rankings = {}
     for cl in CLASSES:
         ranked, _ = ranking.rank_class(race["format"], race["classes"].get(cl, []))
@@ -398,7 +402,10 @@ def main():
         with open(output, "rt") as fed:
             published = json.load(fed)
 
-    results = compute(values.series_file, values.minn, published)
+    try:
+        results = compute(values.series_file, values.minn, published)
+    except ValueError as err:
+        sys.exit(f"Error: {err}")
 
     print_standings(results)
     print_overrides(results)

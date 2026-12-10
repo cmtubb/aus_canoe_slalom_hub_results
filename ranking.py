@@ -18,6 +18,8 @@ FORMATS = ["best_of_two", "heats_finals", "placings"]
 
 FINALS = ["A", "B"]
 
+STATUSES = ["DNS", "DNF", "CAP", "DSQ"]
+
 def run_total(run):
     """ Total (time + penalty) of a completed run, None if the run wasn't completed """
 
@@ -115,6 +117,66 @@ def rank_placings(entries):
     unplaced = [entry for entry in entries if entry.get("place") is None]
 
     return [(entry, entry["place"]) for entry in placed], unplaced
+
+def _is_number(value):
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+def _check_run(run, final=False):
+    """ The problems with one run (a list of strings, empty if it is fine) """
+
+    if not isinstance(run, dict):
+        return [f"run is not an object: {run!r}"]
+
+    problems = []
+    status = run.get("status")
+    if status is not None and status not in STATUSES:
+        problems.append(f"unknown status {status!r} (expected one of {STATUSES})")
+    if status is None:
+        if not _is_number(run.get("time")) or run["time"] <= 0:
+            problems.append(f"run has no time and no status: {run}")
+        if not _is_number(run.get("penalty")) or run["penalty"] < 0:
+            problems.append(f"run has no valid penalty: {run}")
+    if "gates" in run and not all(_is_number(gate) for gate in run["gates"]):
+        problems.append(f"gates are not all numbers: {run['gates']}")
+    if final and run.get("name") not in FINALS:
+        problems.append(f"final has name {run.get('name')!r} (expected one of {FINALS})")
+    return problems
+
+def check_race(race):
+    """ The problems with a race results file, as a list of strings (empty if it
+    is fine), so a bad file is caught before it is published """
+
+    race_format = race.get("format")
+    if race_format not in FORMATS:
+        return [f"format is {race_format!r}, expected one of {FORMATS}"]
+    if not isinstance(race.get("classes"), dict):
+        return ["no 'classes' object"]
+
+    problems = []
+    for cl, entries in race["classes"].items():
+        for n, entry in enumerate(entries):
+            who = f"{cl} #{entry.get('bib', n + 1)} {entry.get('firstname', '')} {entry.get('surname', '')}".rstrip()
+            found = []
+            if not entry.get("surname"):
+                found.append("no surname")
+            if race_format == "best_of_two":
+                runs = entry.get("runs")
+                if not isinstance(runs, list) or not 1 <= len(runs) <= 2:
+                    found.append(f"expected 1 or 2 runs, not {runs!r}")
+                else:
+                    found += [p for run in runs for p in _check_run(run)]
+            elif race_format == "heats_finals":
+                heats = entry.get("heats")
+                if not isinstance(heats, list) or not 1 <= len(heats) <= 2:
+                    found.append(f"expected 1 or 2 heats, not {heats!r}")
+                else:
+                    found += [p for run in heats for p in _check_run(run)]
+                if entry.get("final") is not None:
+                    found += _check_run(entry["final"], final=True)
+            elif entry.get("place") is not None and (not isinstance(entry["place"], int) or entry["place"] < 1):
+                found.append(f"place is {entry['place']!r}")
+            problems += [f"{who}: {p}" for p in found]
+    return problems
 
 def rank_class(race_format, entries):
     """ Rank the entries for one class of a race, returns ([(entry, rank)], [unplaced entries]).

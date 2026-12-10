@@ -6,8 +6,8 @@
   },
   "generated": {
     "source": "2026/series.json",
-    "git_commit": "4dc3dab07e4faa8bd1d6e6ad565943ea6bb1d56b-dirty",
-    "date": "2026-12-03T21:43:47"
+    "git_commit": "4b522d12ca9af9179a149b7ba871b5ebfe343e93-dirty",
+    "date": "2026-12-10T19:03:52"
   },
   "rules": {
     "max_points": 1000,
@@ -53,7 +53,7 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-06",
       "dates_display": "5 - 6 December 2026",
-      "status": "pending",
+      "status": "completed",
       "scaling": 1.0
     },
     {
@@ -77,7 +77,8 @@
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 1000,
-            "vic_state_champs_2026": 895
+            "vic_state_champs_2026": 895,
+            "tas_state_champs_2026": 0
           },
           "total": 1895
         },
@@ -88,293 +89,356 @@
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 833,
-            "vic_state_champs_2026": 789
+            "vic_state_champs_2026": 789,
+            "tas_state_champs_2026": 0
           },
           "total": 1622
         },
         {
           "rank": 3,
-          "firstname": "Tom",
-          "surname": "BILLAUT",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 750,
-            "vic_state_champs_2026": 421
-          },
-          "total": 1171
-        },
-        {
-          "rank": 4,
-          "firstname": "Daniel",
-          "surname": "ELLUL",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 417,
-            "vic_state_champs_2026": 632
-          },
-          "total": 1049
-        },
-        {
-          "rank": 5,
-          "firstname": "Alex",
-          "surname": "XU",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 667,
-            "vic_state_champs_2026": 368
-          },
-          "total": 1035
-        },
-        {
-          "rank": 6,
-          "firstname": "Nick",
-          "surname": "HARRIS",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 500,
-            "vic_state_champs_2026": 526
-          },
-          "total": 1026
-        },
-        {
-          "rank": 7,
-          "firstname": "Hunter",
-          "surname": "FLORISSON",
-          "points": {
-            "wa_state_champs_2026": 1000,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
-          },
-          "total": 1000
-        },
-        {
-          "rank": 7,
-          "firstname": "Ben",
-          "surname": "ROSS",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 1000
-          },
-          "total": 1000
-        },
-        {
-          "rank": 9,
-          "firstname": "Tristan",
-          "surname": "CARTER",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 947
-          },
-          "total": 947
-        },
-        {
-          "rank": 10,
-          "firstname": "Dominic",
-          "surname": "CURTIN",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 917,
-            "vic_state_champs_2026": 0
-          },
-          "total": 917
-        },
-        {
-          "rank": 11,
-          "firstname": "Joshua",
-          "surname": "FAIRBANK",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 583,
-            "vic_state_champs_2026": 316
-          },
-          "total": 899
-        },
-        {
-          "rank": 12,
-          "firstname": "Alexander",
-          "surname": "REDLICH",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 842
-          },
-          "total": 842
-        },
-        {
-          "rank": 13,
-          "firstname": "Rhys",
-          "surname": "MCRAE",
-          "points": {
-            "wa_state_champs_2026": 800,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
-          },
-          "total": 800
-        },
-        {
-          "rank": 14,
-          "firstname": "Zack",
-          "surname": "KYSELA",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 737
-          },
-          "total": 737
-        },
-        {
-          "rank": 15,
-          "firstname": "Louis",
-          "surname": "KUEK",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 684
-          },
-          "total": 684
-        },
-        {
-          "rank": 16,
-          "firstname": "Oliver",
-          "surname": "ABBOTT",
-          "points": {
-            "wa_state_champs_2026": 600,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
-          },
-          "total": 600
-        },
-        {
-          "rank": 17,
-          "firstname": "Oscar",
-          "surname": "CAPES",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 579
-          },
-          "total": 579
-        },
-        {
-          "rank": 18,
           "firstname": "Sam",
           "surname": "LINDUS",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 474
+            "vic_state_champs_2026": 474,
+            "tas_state_champs_2026": 833
           },
-          "total": 474
+          "total": 1307
         },
         {
-          "rank": 19,
-          "firstname": "Louis",
-          "surname": "VARTESI",
-          "points": {
-            "wa_state_champs_2026": 400,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
-          },
-          "total": 400
-        },
-        {
-          "rank": 20,
-          "firstname": "William",
-          "surname": "CASSERLEY",
+          "rank": 4,
+          "firstname": "Tom",
+          "surname": "BILLAUT",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 333,
-            "vic_state_champs_2026": 0
+            "nsw_state_champs_2026": 750,
+            "vic_state_champs_2026": 421,
+            "tas_state_champs_2026": 0
           },
-          "total": 333
+          "total": 1171
         },
         {
-          "rank": 21,
+          "rank": 5,
+          "firstname": "Daniel",
+          "surname": "ELLUL",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 417,
+            "vic_state_champs_2026": 632,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1049
+        },
+        {
+          "rank": 6,
+          "firstname": "Alex",
+          "surname": "XU",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 667,
+            "vic_state_champs_2026": 368,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1035
+        },
+        {
+          "rank": 7,
+          "firstname": "Nick",
+          "surname": "HARRIS",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 500,
+            "vic_state_champs_2026": 526,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1026
+        },
+        {
+          "rank": 8,
+          "firstname": "Hunter",
+          "surname": "FLORISSON",
+          "points": {
+            "wa_state_champs_2026": 1000,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1000
+        },
+        {
+          "rank": 8,
+          "firstname": "Ben",
+          "surname": "ROSS",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 1000,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1000
+        },
+        {
+          "rank": 8,
+          "firstname": "Hamish",
+          "surname": "DALZIEL",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 1000
+          },
+          "total": 1000
+        },
+        {
+          "rank": 11,
+          "firstname": "Tristan",
+          "surname": "CARTER",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 947,
+            "tas_state_champs_2026": 0
+          },
+          "total": 947
+        },
+        {
+          "rank": 12,
           "firstname": "Ari",
           "surname": "DAVEY",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 263
+            "vic_state_champs_2026": 263,
+            "tas_state_champs_2026": 667
           },
-          "total": 263
+          "total": 930
         },
         {
-          "rank": 22,
-          "firstname": "Vinnie",
-          "surname": "DURKIN",
+          "rank": 13,
+          "firstname": "Dominic",
+          "surname": "CURTIN",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 250,
-            "vic_state_champs_2026": 0
+            "nsw_state_champs_2026": 917,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
-          "total": 250
+          "total": 917
         },
         {
-          "rank": 23,
+          "rank": 14,
+          "firstname": "Joshua",
+          "surname": "FAIRBANK",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 583,
+            "vic_state_champs_2026": 316,
+            "tas_state_champs_2026": 0
+          },
+          "total": 899
+        },
+        {
+          "rank": 15,
+          "firstname": "Alexander",
+          "surname": "REDLICH",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 842,
+            "tas_state_champs_2026": 0
+          },
+          "total": 842
+        },
+        {
+          "rank": 16,
+          "firstname": "Rhys",
+          "surname": "MCRAE",
+          "points": {
+            "wa_state_champs_2026": 800,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 800
+        },
+        {
+          "rank": 17,
+          "firstname": "Zack",
+          "surname": "KYSELA",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 737,
+            "tas_state_champs_2026": 0
+          },
+          "total": 737
+        },
+        {
+          "rank": 18,
+          "firstname": "Louis",
+          "surname": "KUEK",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 684,
+            "tas_state_champs_2026": 0
+          },
+          "total": 684
+        },
+        {
+          "rank": 19,
+          "firstname": "Oliver",
+          "surname": "ABBOTT",
+          "points": {
+            "wa_state_champs_2026": 600,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 600
+        },
+        {
+          "rank": 20,
+          "firstname": "Oscar",
+          "surname": "CAPES",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 579,
+            "tas_state_champs_2026": 0
+          },
+          "total": 579
+        },
+        {
+          "rank": 21,
           "firstname": "Leith",
           "surname": "WAKEFIELD",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 211
+            "vic_state_champs_2026": 211,
+            "tas_state_champs_2026": 333
           },
-          "total": 211
+          "total": 544
+        },
+        {
+          "rank": 22,
+          "firstname": "Peter",
+          "surname": "ECKHARDT",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 500
+          },
+          "total": 500
+        },
+        {
+          "rank": 23,
+          "firstname": "Louis",
+          "surname": "VARTESI",
+          "points": {
+            "wa_state_champs_2026": 400,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 400
         },
         {
           "rank": 24,
+          "firstname": "William",
+          "surname": "CASSERLEY",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 333,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 333
+        },
+        {
+          "rank": 25,
+          "firstname": "Vinnie",
+          "surname": "DURKIN",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 250,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 250
+        },
+        {
+          "rank": 26,
           "firstname": "Keo",
           "surname": "DURKIN",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 167,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 167
         },
         {
-          "rank": 25,
+          "rank": 26,
+          "firstname": "Pippin",
+          "surname": "WAKEFIELD",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 167
+          },
+          "total": 167
+        },
+        {
+          "rank": 28,
           "firstname": "Michael",
           "surname": "LAU GOOEY",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 158
+            "vic_state_champs_2026": 158,
+            "tas_state_champs_2026": 0
           },
           "total": 158
         },
         {
-          "rank": 26,
+          "rank": 29,
           "firstname": "Robert",
           "surname": "MCCONNELL",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 105
+            "vic_state_champs_2026": 105,
+            "tas_state_champs_2026": 0
           },
           "total": 105
         },
         {
-          "rank": 27,
+          "rank": 30,
           "firstname": "Hugo",
           "surname": "GILES",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 83,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 83
         },
         {
-          "rank": 28,
+          "rank": 31,
           "firstname": "Anton",
           "surname": "KING",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 53
+            "vic_state_champs_2026": 53,
+            "tas_state_champs_2026": 0
           },
           "total": 53
         }
@@ -607,6 +671,48 @@
               "points": 53
             }
           ]
+        },
+        "tas_state_champs_2026": {
+          "field_size": 6,
+          "n_used": 6,
+          "placings": [
+            {
+              "place": 1,
+              "firstname": "Hamish",
+              "surname": "DALZIEL",
+              "points": 1000
+            },
+            {
+              "place": 2,
+              "firstname": "Sam",
+              "surname": "LINDUS",
+              "points": 833
+            },
+            {
+              "place": 3,
+              "firstname": "Ari",
+              "surname": "DAVEY",
+              "points": 667
+            },
+            {
+              "place": 4,
+              "firstname": "Peter",
+              "surname": "ECKHARDT",
+              "points": 500
+            },
+            {
+              "place": 5,
+              "firstname": "Leith",
+              "surname": "WAKEFIELD",
+              "points": 333
+            },
+            {
+              "place": 6,
+              "firstname": "Pippin",
+              "surname": "WAKEFIELD",
+              "points": 167
+            }
+          ]
         }
       }
     },
@@ -619,7 +725,8 @@
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 939,
-            "vic_state_champs_2026": 950
+            "vic_state_champs_2026": 950,
+            "tas_state_champs_2026": 0
           },
           "total": 1889
         },
@@ -630,788 +737,1172 @@
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 818,
-            "vic_state_champs_2026": 1000
+            "vic_state_champs_2026": 1000,
+            "tas_state_champs_2026": 0
           },
           "total": 1818
         },
         {
           "rank": 3,
-          "firstname": "Tom",
-          "surname": "BILLAUT",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 727,
-            "vic_state_champs_2026": 875
-          },
-          "total": 1602
-        },
-        {
-          "rank": 4,
-          "firstname": "Alex",
-          "surname": "XU",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 667,
-            "vic_state_champs_2026": 825
-          },
-          "total": 1492
-        },
-        {
-          "rank": 5,
-          "firstname": "Daniel",
-          "surname": "ELLUL",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 545,
-            "vic_state_champs_2026": 850
-          },
-          "total": 1395
-        },
-        {
-          "rank": 6,
-          "firstname": "Joshua",
-          "surname": "FAIRBANK",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 576,
-            "vic_state_champs_2026": 525
-          },
-          "total": 1101
-        },
-        {
-          "rank": 7,
-          "firstname": "Timothy",
-          "surname": "ANDERSON",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 1000,
-            "vic_state_champs_2026": 0
-          },
-          "total": 1000
-        },
-        {
-          "rank": 7,
-          "firstname": "Rhys",
-          "surname": "MCRAE",
-          "points": {
-            "wa_state_champs_2026": 1000,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
-          },
-          "total": 1000
-        },
-        {
-          "rank": 9,
-          "firstname": "Nick",
-          "surname": "HARRIS",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 485,
-            "vic_state_champs_2026": 500
-          },
-          "total": 985
-        },
-        {
-          "rank": 10,
-          "firstname": "Ben",
-          "surname": "ROSS",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 975
-          },
-          "total": 975
-        },
-        {
-          "rank": 11,
-          "firstname": "Benjamin",
-          "surname": "POPE",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 970,
-            "vic_state_champs_2026": 0
-          },
-          "total": 970
-        },
-        {
-          "rank": 12,
-          "firstname": "Louis",
-          "surname": "KUEK",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 925
-          },
-          "total": 925
-        },
-        {
-          "rank": 13,
-          "firstname": "Merle",
-          "surname": "LONG",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 909,
-            "vic_state_champs_2026": 0
-          },
-          "total": 909
-        },
-        {
-          "rank": 14,
-          "firstname": "Hunter",
-          "surname": "FLORISSON",
-          "points": {
-            "wa_state_champs_2026": 900,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
-          },
-          "total": 900
-        },
-        {
-          "rank": 14,
-          "firstname": "Zack",
-          "surname": "KYSELA",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 900
-          },
-          "total": 900
-        },
-        {
-          "rank": 16,
-          "firstname": "James",
-          "surname": "STAMP",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 879,
-            "vic_state_champs_2026": 0
-          },
-          "total": 879
-        },
-        {
-          "rank": 17,
-          "firstname": "Angus",
-          "surname": "THOMPSON",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 848,
-            "vic_state_champs_2026": 0
-          },
-          "total": 848
-        },
-        {
-          "rank": 18,
-          "firstname": "Vojtech",
-          "surname": "PETRICEK",
-          "points": {
-            "wa_state_champs_2026": 800,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
-          },
-          "total": 800
-        },
-        {
-          "rank": 18,
-          "firstname": "Mark",
-          "surname": "NICHOLDS",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 800
-          },
-          "total": 800
-        },
-        {
-          "rank": 20,
-          "firstname": "Kingston",
-          "surname": "STODDART",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 424,
-            "vic_state_champs_2026": 375
-          },
-          "total": 799
-        },
-        {
-          "rank": 21,
           "firstname": "Munro",
           "surname": "MACQUEEN",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 788,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 968
           },
-          "total": 788
+          "total": 1756
         },
         {
-          "rank": 22,
-          "firstname": "Andrew",
-          "surname": "STAMP",
+          "rank": 4,
+          "firstname": "Tom",
+          "surname": "BILLAUT",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 775
+            "nsw_state_champs_2026": 727,
+            "vic_state_champs_2026": 875,
+            "tas_state_champs_2026": 0
           },
-          "total": 775
+          "total": 1602
         },
         {
-          "rank": 23,
-          "firstname": "Dominic",
-          "surname": "CURTIN",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 758,
-            "vic_state_champs_2026": 0
-          },
-          "total": 758
-        },
-        {
-          "rank": 24,
-          "firstname": "Anton",
-          "surname": "KING",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 750
-          },
-          "total": 750
-        },
-        {
-          "rank": 25,
+          "rank": 5,
           "firstname": "Ari",
           "surname": "DAVEY",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 725
+            "vic_state_champs_2026": 725,
+            "tas_state_champs_2026": 774
           },
-          "total": 725
+          "total": 1499
         },
         {
-          "rank": 26,
-          "firstname": "David",
-          "surname": "BURDETT",
+          "rank": 6,
+          "firstname": "Alex",
+          "surname": "XU",
           "points": {
-            "wa_state_champs_2026": 700,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 667,
+            "vic_state_champs_2026": 825,
+            "tas_state_champs_2026": 0
           },
-          "total": 700
+          "total": 1492
         },
         {
-          "rank": 26,
+          "rank": 7,
           "firstname": "Daniel",
-          "surname": "SHAMIEH",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 700
-          },
-          "total": 700
-        },
-        {
-          "rank": 28,
-          "firstname": "Bradley",
-          "surname": "WOOD",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 697,
-            "vic_state_champs_2026": 0
-          },
-          "total": 697
-        },
-        {
-          "rank": 29,
-          "firstname": "Maximus",
-          "surname": "KARAMZALIS",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 675
-          },
-          "total": 675
-        },
-        {
-          "rank": 30,
-          "firstname": "Archie",
-          "surname": "NELSON",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 636,
-            "vic_state_champs_2026": 25
-          },
-          "total": 661
-        },
-        {
-          "rank": 31,
-          "firstname": "Robert",
-          "surname": "MCCONNELL",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 650
-          },
-          "total": 650
-        },
-        {
-          "rank": 32,
-          "firstname": "Luca",
-          "surname": "FAELIS",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 625
-          },
-          "total": 625
-        },
-        {
-          "rank": 33,
-          "firstname": "Chris",
-          "surname": "TUBB",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 606,
-            "vic_state_champs_2026": 0
-          },
-          "total": 606
-        },
-        {
-          "rank": 34,
-          "firstname": "Cody",
-          "surname": "POPE",
-          "points": {
-            "wa_state_champs_2026": 600,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
-          },
-          "total": 600
-        },
-        {
-          "rank": 34,
-          "firstname": "Alexander",
           "surname": "ELLUL",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 600
+            "nsw_state_champs_2026": 545,
+            "vic_state_champs_2026": 850,
+            "tas_state_champs_2026": 0
           },
-          "total": 600
+          "total": 1395
         },
         {
-          "rank": 36,
-          "firstname": "Dave",
-          "surname": "LINDUS",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 575
-          },
-          "total": 575
-        },
-        {
-          "rank": 37,
+          "rank": 8,
           "firstname": "Sam",
           "surname": "LINDUS",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 550
+            "vic_state_champs_2026": 550,
+            "tas_state_champs_2026": 839
           },
-          "total": 550
+          "total": 1389
         },
         {
-          "rank": 38,
-          "firstname": "Kevin",
-          "surname": "SONGBERG",
+          "rank": 9,
+          "firstname": "Dave",
+          "surname": "LINDUS",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 515,
-            "vic_state_champs_2026": 0
-          },
-          "total": 515
-        },
-        {
-          "rank": 39,
-          "firstname": "Bevan",
-          "surname": "DASHWOOD",
-          "points": {
-            "wa_state_champs_2026": 500,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 575,
+            "tas_state_champs_2026": 742
           },
-          "total": 500
+          "total": 1317
         },
         {
-          "rank": 40,
+          "rank": 10,
+          "firstname": "Joshua",
+          "surname": "FAIRBANK",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 576,
+            "vic_state_champs_2026": 525,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1101
+        },
+        {
+          "rank": 11,
           "firstname": "Leith",
           "surname": "WAKEFIELD",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 475
+            "vic_state_champs_2026": 475,
+            "tas_state_champs_2026": 613
           },
-          "total": 475
+          "total": 1088
+        },
+        {
+          "rank": 12,
+          "firstname": "Timothy",
+          "surname": "ANDERSON",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 1000,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1000
+        },
+        {
+          "rank": 12,
+          "firstname": "Rhys",
+          "surname": "MCRAE",
+          "points": {
+            "wa_state_champs_2026": 1000,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1000
+        },
+        {
+          "rank": 12,
+          "firstname": "Hamish",
+          "surname": "DALZIEL",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 1000
+          },
+          "total": 1000
+        },
+        {
+          "rank": 15,
+          "firstname": "Nick",
+          "surname": "HARRIS",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 485,
+            "vic_state_champs_2026": 500,
+            "tas_state_champs_2026": 0
+          },
+          "total": 985
+        },
+        {
+          "rank": 16,
+          "firstname": "Ben",
+          "surname": "ROSS",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 975,
+            "tas_state_champs_2026": 0
+          },
+          "total": 975
+        },
+        {
+          "rank": 17,
+          "firstname": "Benjamin",
+          "surname": "POPE",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 970,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 970
+        },
+        {
+          "rank": 18,
+          "firstname": "Jake",
+          "surname": "WHERRETT",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 935
+          },
+          "total": 935
+        },
+        {
+          "rank": 19,
+          "firstname": "Louis",
+          "surname": "KUEK",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 925,
+            "tas_state_champs_2026": 0
+          },
+          "total": 925
+        },
+        {
+          "rank": 20,
+          "firstname": "Merle",
+          "surname": "LONG",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 909,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 909
+        },
+        {
+          "rank": 21,
+          "firstname": "Matt",
+          "surname": "DALZIEL",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 903
+          },
+          "total": 903
+        },
+        {
+          "rank": 22,
+          "firstname": "Hunter",
+          "surname": "FLORISSON",
+          "points": {
+            "wa_state_champs_2026": 900,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 900
+        },
+        {
+          "rank": 22,
+          "firstname": "Zack",
+          "surname": "KYSELA",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 900,
+            "tas_state_champs_2026": 0
+          },
+          "total": 900
+        },
+        {
+          "rank": 24,
+          "firstname": "James",
+          "surname": "STAMP",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 879,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 879
+        },
+        {
+          "rank": 25,
+          "firstname": "Tim",
+          "surname": "WHERRETT",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 871
+          },
+          "total": 871
+        },
+        {
+          "rank": 26,
+          "firstname": "Angus",
+          "surname": "THOMPSON",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 848,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 848
+        },
+        {
+          "rank": 27,
+          "firstname": "Stewart",
+          "surname": "BENNETT",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 806
+          },
+          "total": 806
+        },
+        {
+          "rank": 28,
+          "firstname": "Vojtech",
+          "surname": "PETRICEK",
+          "points": {
+            "wa_state_champs_2026": 800,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 800
+        },
+        {
+          "rank": 28,
+          "firstname": "Mark",
+          "surname": "NICHOLDS",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 800,
+            "tas_state_champs_2026": 0
+          },
+          "total": 800
+        },
+        {
+          "rank": 30,
+          "firstname": "Kingston",
+          "surname": "STODDART",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 424,
+            "vic_state_champs_2026": 375,
+            "tas_state_champs_2026": 0
+          },
+          "total": 799
+        },
+        {
+          "rank": 31,
+          "firstname": "Andrew",
+          "surname": "STAMP",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 775,
+            "tas_state_champs_2026": 0
+          },
+          "total": 775
+        },
+        {
+          "rank": 32,
+          "firstname": "Dominic",
+          "surname": "CURTIN",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 758,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 758
+        },
+        {
+          "rank": 33,
+          "firstname": "Anton",
+          "surname": "KING",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 750,
+            "tas_state_champs_2026": 0
+          },
+          "total": 750
+        },
+        {
+          "rank": 34,
+          "firstname": "Dougal",
+          "surname": "FOLDER",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 710
+          },
+          "total": 710
+        },
+        {
+          "rank": 35,
+          "firstname": "David",
+          "surname": "BURDETT",
+          "points": {
+            "wa_state_champs_2026": 700,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 700
+        },
+        {
+          "rank": 35,
+          "firstname": "Daniel",
+          "surname": "SHAMIEH",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 700,
+            "tas_state_champs_2026": 0
+          },
+          "total": 700
+        },
+        {
+          "rank": 37,
+          "firstname": "Bradley",
+          "surname": "WOOD",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 697,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 697
+        },
+        {
+          "rank": 38,
+          "firstname": "Andrew",
+          "surname": "WAKEFIELD",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 677
+          },
+          "total": 677
+        },
+        {
+          "rank": 39,
+          "firstname": "Maximus",
+          "surname": "KARAMZALIS",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 675,
+            "tas_state_champs_2026": 0
+          },
+          "total": 675
+        },
+        {
+          "rank": 40,
+          "firstname": "Archie",
+          "surname": "NELSON",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 636,
+            "vic_state_champs_2026": 25,
+            "tas_state_champs_2026": 0
+          },
+          "total": 661
         },
         {
           "rank": 41,
+          "firstname": "Robert",
+          "surname": "MCCONNELL",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 650,
+            "tas_state_champs_2026": 0
+          },
+          "total": 650
+        },
+        {
+          "rank": 42,
+          "firstname": "Christopher",
+          "surname": "NOBLE",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 645
+          },
+          "total": 645
+        },
+        {
+          "rank": 43,
+          "firstname": "Luca",
+          "surname": "FAELIS",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 625,
+            "tas_state_champs_2026": 0
+          },
+          "total": 625
+        },
+        {
+          "rank": 44,
+          "firstname": "Keith",
+          "surname": "MACQUEEN",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 613
+          },
+          "total": 613
+        },
+        {
+          "rank": 45,
+          "firstname": "Chris",
+          "surname": "TUBB",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 606,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 606
+        },
+        {
+          "rank": 46,
+          "firstname": "Cody",
+          "surname": "POPE",
+          "points": {
+            "wa_state_champs_2026": 600,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 600
+        },
+        {
+          "rank": 46,
+          "firstname": "Alexander",
+          "surname": "ELLUL",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 600,
+            "tas_state_champs_2026": 0
+          },
+          "total": 600
+        },
+        {
+          "rank": 48,
+          "firstname": "John",
+          "surname": "BOROJEVIC",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 548
+          },
+          "total": 548
+        },
+        {
+          "rank": 49,
+          "firstname": "Pippin",
+          "surname": "WAKEFIELD",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 516
+          },
+          "total": 516
+        },
+        {
+          "rank": 50,
+          "firstname": "Kevin",
+          "surname": "SONGBERG",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 515,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 515
+        },
+        {
+          "rank": 51,
+          "firstname": "Bevan",
+          "surname": "DASHWOOD",
+          "points": {
+            "wa_state_champs_2026": 500,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 500
+        },
+        {
+          "rank": 52,
+          "firstname": "Ashley",
+          "surname": "NOBLE",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 484
+          },
+          "total": 484
+        },
+        {
+          "rank": 53,
           "firstname": "William",
           "surname": "CASSERLEY",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 455,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 455
         },
         {
-          "rank": 42,
+          "rank": 54,
+          "firstname": "Russell",
+          "surname": "HORTON",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 452
+          },
+          "total": 452
+        },
+        {
+          "rank": 55,
           "firstname": "Tristan",
           "surname": "SPEED",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 450
+            "vic_state_champs_2026": 450,
+            "tas_state_champs_2026": 0
           },
           "total": 450
         },
         {
-          "rank": 43,
+          "rank": 56,
           "firstname": "James",
           "surname": "HAMMOND",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 425
+            "vic_state_champs_2026": 425,
+            "tas_state_champs_2026": 0
           },
           "total": 425
         },
         {
-          "rank": 44,
+          "rank": 57,
+          "firstname": "Oliver",
+          "surname": "CARMICHAEL",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 419
+          },
+          "total": 419
+        },
+        {
+          "rank": 58,
           "firstname": "Oliver",
           "surname": "ABBOTT",
           "points": {
             "wa_state_champs_2026": 400,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 400
         },
         {
-          "rank": 44,
+          "rank": 58,
           "firstname": "Chris",
           "surname": "RUNTING",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 400
+            "vic_state_champs_2026": 400,
+            "tas_state_champs_2026": 0
           },
           "total": 400
         },
         {
-          "rank": 46,
+          "rank": 60,
           "firstname": "Brock",
           "surname": "FLOWERS",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 394,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 394
         },
         {
-          "rank": 47,
+          "rank": 61,
+          "firstname": "Scott",
+          "surname": "TAYLOR",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 387
+          },
+          "total": 387
+        },
+        {
+          "rank": 62,
           "firstname": "Scott",
           "surname": "WILLIAMS",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 364,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 364
         },
         {
-          "rank": 48,
+          "rank": 63,
+          "firstname": "Hugo",
+          "surname": "CLARK",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 355
+          },
+          "total": 355
+        },
+        {
+          "rank": 64,
           "firstname": "Oscar",
           "surname": "CAPES",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 350
+            "vic_state_champs_2026": 350,
+            "tas_state_champs_2026": 0
           },
           "total": 350
         },
         {
-          "rank": 49,
+          "rank": 65,
           "firstname": "Vinnie",
           "surname": "DURKIN",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 333,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 333
         },
         {
-          "rank": 50,
+          "rank": 66,
           "firstname": "Ned",
           "surname": "MIDDLETON",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 325
+            "vic_state_champs_2026": 325,
+            "tas_state_champs_2026": 0
           },
           "total": 325
         },
         {
-          "rank": 51,
+          "rank": 67,
+          "firstname": "Jonathan",
+          "surname": "KNOX",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 323
+          },
+          "total": 323
+        },
+        {
+          "rank": 68,
           "firstname": "Paul",
           "surname": "MOSES",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 303,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 303
         },
         {
-          "rank": 52,
+          "rank": 69,
           "firstname": "Terry",
           "surname": "BOLLAND",
           "points": {
             "wa_state_champs_2026": 300,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 300
         },
         {
-          "rank": 52,
+          "rank": 69,
           "firstname": "Xander",
           "surname": "BELL",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 300
+            "vic_state_champs_2026": 300,
+            "tas_state_champs_2026": 0
           },
           "total": 300
         },
         {
-          "rank": 54,
+          "rank": 71,
+          "firstname": "Jonti",
+          "surname": "HOUSE",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 290
+          },
+          "total": 290
+        },
+        {
+          "rank": 72,
           "firstname": "Simon",
           "surname": "WATSON",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 275
+            "vic_state_champs_2026": 275,
+            "tas_state_champs_2026": 0
           },
           "total": 275
         },
         {
-          "rank": 55,
+          "rank": 73,
           "firstname": "Keo",
           "surname": "DURKIN",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 273,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 273
         },
         {
-          "rank": 56,
+          "rank": 74,
+          "firstname": "Paul",
+          "surname": "DAVEY",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 258
+          },
+          "total": 258
+        },
+        {
+          "rank": 75,
           "firstname": "Elliot",
           "surname": "HORAN",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 250
+            "vic_state_champs_2026": 250,
+            "tas_state_champs_2026": 0
           },
           "total": 250
         },
         {
-          "rank": 57,
+          "rank": 76,
           "firstname": "Myles",
           "surname": "FLOWERS",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 242,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 242
         },
         {
-          "rank": 58,
+          "rank": 77,
+          "firstname": "Luke",
+          "surname": "BENNETT",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 226
+          },
+          "total": 226
+        },
+        {
+          "rank": 78,
           "firstname": "Andre",
           "surname": "GARFI",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 225
+            "vic_state_champs_2026": 225,
+            "tas_state_champs_2026": 0
           },
           "total": 225
         },
         {
-          "rank": 59,
+          "rank": 79,
           "firstname": "Hugo",
           "surname": "GILES",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 212,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 212
         },
         {
-          "rank": 60,
+          "rank": 80,
           "firstname": "Patrick",
           "surname": "XU",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 61,
-            "vic_state_champs_2026": 150
+            "vic_state_champs_2026": 150,
+            "tas_state_champs_2026": 0
           },
           "total": 211
         },
         {
-          "rank": 61,
+          "rank": 81,
           "firstname": "Glen",
           "surname": "SMITH",
           "points": {
             "wa_state_champs_2026": 200,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 200
         },
         {
-          "rank": 61,
+          "rank": 81,
           "firstname": "Michael",
           "surname": "LAU GOOEY",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 200
+            "vic_state_champs_2026": 200,
+            "tas_state_champs_2026": 0
           },
           "total": 200
         },
         {
-          "rank": 63,
+          "rank": 83,
+          "firstname": "Ned",
+          "surname": "ROWDEN",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 194
+          },
+          "total": 194
+        },
+        {
+          "rank": 84,
           "firstname": "Warwick",
           "surname": "CHATE",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 182,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 182
         },
         {
-          "rank": 64,
+          "rank": 85,
           "firstname": "Otis",
           "surname": "HAMMOND",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 175
+            "vic_state_champs_2026": 175,
+            "tas_state_champs_2026": 0
           },
           "total": 175
         },
         {
-          "rank": 65,
+          "rank": 86,
+          "firstname": "Archie",
+          "surname": "CLARK",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 161
+          },
+          "total": 161
+        },
+        {
+          "rank": 87,
           "firstname": "Matt",
           "surname": "DURKIN",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 152,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 152
         },
         {
-          "rank": 66,
+          "rank": 88,
+          "firstname": "Philip",
+          "surname": "SCOTT",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 129
+          },
+          "total": 129
+        },
+        {
+          "rank": 89,
           "firstname": "Ben",
           "surname": "PATRICK",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 125
+            "vic_state_champs_2026": 125,
+            "tas_state_champs_2026": 0
           },
           "total": 125
         },
         {
-          "rank": 67,
+          "rank": 90,
           "firstname": "Jye",
           "surname": "DEAVES",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 121,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 121
         },
         {
-          "rank": 68,
+          "rank": 91,
           "firstname": "Louis",
           "surname": "VARTESI",
           "points": {
             "wa_state_champs_2026": 100,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 100
         },
         {
-          "rank": 68,
+          "rank": 91,
           "firstname": "Josh",
           "surname": "FRASER",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 100
+            "vic_state_champs_2026": 100,
+            "tas_state_champs_2026": 0
           },
           "total": 100
         },
         {
-          "rank": 70,
+          "rank": 93,
+          "firstname": "Struan",
+          "surname": "MACQUEEN",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 97
+          },
+          "total": 97
+        },
+        {
+          "rank": 94,
           "firstname": "Reilly",
           "surname": "LACHMANN",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 91,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 91
         },
         {
-          "rank": 71,
+          "rank": 95,
           "firstname": "Oliver",
           "surname": "THACKWRAY",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 75
+            "vic_state_champs_2026": 75,
+            "tas_state_champs_2026": 0
           },
           "total": 75
         },
         {
-          "rank": 72,
+          "rank": 96,
+          "firstname": "Ewan",
+          "surname": "WAKEFIELD",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 65
+          },
+          "total": 65
+        },
+        {
+          "rank": 97,
           "firstname": "Julian",
           "surname": "PATRICK",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 50
+            "vic_state_champs_2026": 50,
+            "tas_state_champs_2026": 0
           },
           "total": 50
         },
         {
-          "rank": 73,
+          "rank": 98,
+          "firstname": "Daniel",
+          "surname": "KIPPAX",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 32
+          },
+          "total": 32
+        },
+        {
+          "rank": 99,
           "firstname": "Zac",
           "surname": "WILLIAMS",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 30,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 30
         }
@@ -1932,6 +2423,198 @@
               "points": 25
             }
           ]
+        },
+        "tas_state_champs_2026": {
+          "field_size": 31,
+          "n_used": 31,
+          "placings": [
+            {
+              "place": 1,
+              "firstname": "Hamish",
+              "surname": "DALZIEL",
+              "points": 1000
+            },
+            {
+              "place": 2,
+              "firstname": "Munro",
+              "surname": "MACQUEEN",
+              "points": 968
+            },
+            {
+              "place": 3,
+              "firstname": "Jake",
+              "surname": "WHERRETT",
+              "points": 935
+            },
+            {
+              "place": 4,
+              "firstname": "Matt",
+              "surname": "DALZIEL",
+              "points": 903
+            },
+            {
+              "place": 5,
+              "firstname": "Tim",
+              "surname": "WHERRETT",
+              "points": 871
+            },
+            {
+              "place": 6,
+              "firstname": "Sam",
+              "surname": "LINDUS",
+              "points": 839
+            },
+            {
+              "place": 7,
+              "firstname": "Stewart",
+              "surname": "BENNETT",
+              "points": 806
+            },
+            {
+              "place": 8,
+              "firstname": "Ari",
+              "surname": "DAVEY",
+              "points": 774
+            },
+            {
+              "place": 9,
+              "firstname": "Dave",
+              "surname": "LINDUS",
+              "points": 742
+            },
+            {
+              "place": 10,
+              "firstname": "Dougal",
+              "surname": "FOLDER",
+              "points": 710
+            },
+            {
+              "place": 11,
+              "firstname": "Andrew",
+              "surname": "WAKEFIELD",
+              "points": 677
+            },
+            {
+              "place": 12,
+              "firstname": "Christopher",
+              "surname": "NOBLE",
+              "points": 645
+            },
+            {
+              "place": 13,
+              "firstname": "Leith",
+              "surname": "WAKEFIELD",
+              "points": 613
+            },
+            {
+              "place": 13,
+              "firstname": "Keith",
+              "surname": "MACQUEEN",
+              "points": 613
+            },
+            {
+              "place": 15,
+              "firstname": "John",
+              "surname": "BOROJEVIC",
+              "points": 548
+            },
+            {
+              "place": 16,
+              "firstname": "Pippin",
+              "surname": "WAKEFIELD",
+              "points": 516
+            },
+            {
+              "place": 17,
+              "firstname": "Ashley",
+              "surname": "NOBLE",
+              "points": 484
+            },
+            {
+              "place": 18,
+              "firstname": "Russell",
+              "surname": "HORTON",
+              "points": 452
+            },
+            {
+              "place": 19,
+              "firstname": "Oliver",
+              "surname": "CARMICHAEL",
+              "points": 419
+            },
+            {
+              "place": 20,
+              "firstname": "Scott",
+              "surname": "TAYLOR",
+              "points": 387
+            },
+            {
+              "place": 21,
+              "firstname": "Hugo",
+              "surname": "CLARK",
+              "points": 355
+            },
+            {
+              "place": 22,
+              "firstname": "Jonathan",
+              "surname": "KNOX",
+              "points": 323
+            },
+            {
+              "place": 23,
+              "firstname": "Jonti",
+              "surname": "HOUSE",
+              "points": 290
+            },
+            {
+              "place": 24,
+              "firstname": "Paul",
+              "surname": "DAVEY",
+              "points": 258
+            },
+            {
+              "place": 25,
+              "firstname": "Luke",
+              "surname": "BENNETT",
+              "points": 226
+            },
+            {
+              "place": 26,
+              "firstname": "Ned",
+              "surname": "ROWDEN",
+              "points": 194
+            },
+            {
+              "place": 27,
+              "firstname": "Archie",
+              "surname": "CLARK",
+              "points": 161
+            },
+            {
+              "place": 28,
+              "firstname": "Philip",
+              "surname": "SCOTT",
+              "points": 129
+            },
+            {
+              "place": 29,
+              "firstname": "Struan",
+              "surname": "MACQUEEN",
+              "points": 97
+            },
+            {
+              "place": 30,
+              "firstname": "Ewan",
+              "surname": "WAKEFIELD",
+              "points": 65
+            },
+            {
+              "place": 31,
+              "firstname": "Daniel",
+              "surname": "KIPPAX",
+              "points": 32
+            }
+          ]
         }
       }
     },
@@ -1939,243 +2622,277 @@
       "standings": [
         {
           "rank": 1,
-          "firstname": "Lara",
-          "surname": "WYLIE",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 875,
-            "vic_state_champs_2026": 818
-          },
-          "total": 1693
-        },
-        {
-          "rank": 2,
-          "firstname": "Madeline",
-          "surname": "BLACKLOCK",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 813,
-            "vic_state_champs_2026": 727
-          },
-          "total": 1540
-        },
-        {
-          "rank": 3,
-          "firstname": "Stella",
-          "surname": "DAVIES",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 750,
-            "vic_state_champs_2026": 636
-          },
-          "total": 1386
-        },
-        {
-          "rank": 4,
-          "firstname": "Amelia",
-          "surname": "WATSON",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 625,
-            "vic_state_champs_2026": 545
-          },
-          "total": 1170
-        },
-        {
-          "rank": 5,
-          "firstname": "Helena",
-          "surname": "DORE",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 688,
-            "vic_state_champs_2026": 455
-          },
-          "total": 1143
-        },
-        {
-          "rank": 6,
-          "firstname": "Codie",
-          "surname": "DAVIDSON",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 1000,
-            "vic_state_champs_2026": 0
-          },
-          "total": 1000
-        },
-        {
-          "rank": 6,
-          "firstname": "Isabella",
-          "surname": "FLORISSON",
-          "points": {
-            "wa_state_champs_2026": 1000,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
-          },
-          "total": 1000
-        },
-        {
-          "rank": 6,
-          "firstname": "Georgie",
-          "surname": "O'CALLAGHAN",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 1000
-          },
-          "total": 1000
-        },
-        {
-          "rank": 9,
           "firstname": "Claire",
           "surname": "CLEMENTS",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 938,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 1000
           },
-          "total": 938
+          "total": 1938
         },
         {
-          "rank": 10,
-          "firstname": "Sarah",
-          "surname": "CROSBEE",
+          "rank": 2,
+          "firstname": "Lara",
+          "surname": "WYLIE",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 909
+            "nsw_state_champs_2026": 875,
+            "vic_state_champs_2026": 818,
+            "tas_state_champs_2026": 0
           },
-          "total": 909
+          "total": 1693
         },
         {
-          "rank": 11,
-          "firstname": "Khloe",
-          "surname": "SCHWARZER",
+          "rank": 3,
+          "firstname": "Madeline",
+          "surname": "BLACKLOCK",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 563,
-            "vic_state_champs_2026": 182
+            "nsw_state_champs_2026": 813,
+            "vic_state_champs_2026": 727,
+            "tas_state_champs_2026": 0
           },
-          "total": 745
+          "total": 1540
         },
         {
-          "rank": 12,
-          "firstname": "Lilly",
-          "surname": "HENDRIE",
+          "rank": 4,
+          "firstname": "Stella",
+          "surname": "DAVIES",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 500,
-            "vic_state_champs_2026": 0
+            "nsw_state_champs_2026": 750,
+            "vic_state_champs_2026": 636,
+            "tas_state_champs_2026": 0
           },
-          "total": 500
+          "total": 1386
         },
         {
-          "rank": 13,
-          "firstname": "Nia",
-          "surname": "DAVEY",
+          "rank": 5,
+          "firstname": "Amelia",
+          "surname": "WATSON",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 438,
-            "vic_state_champs_2026": 0
+            "nsw_state_champs_2026": 625,
+            "vic_state_champs_2026": 545,
+            "tas_state_champs_2026": 0
           },
-          "total": 438
+          "total": 1170
         },
         {
-          "rank": 14,
+          "rank": 6,
+          "firstname": "Helena",
+          "surname": "DORE",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 688,
+            "vic_state_champs_2026": 455,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1143
+        },
+        {
+          "rank": 7,
           "firstname": "Iona",
           "surname": "MACQUEEN",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 375,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 667
           },
-          "total": 375
+          "total": 1042
         },
         {
-          "rank": 15,
-          "firstname": "Abigail",
-          "surname": "WATSON",
+          "rank": 8,
+          "firstname": "Codie",
+          "surname": "DAVIDSON",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 1000,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1000
+        },
+        {
+          "rank": 8,
+          "firstname": "Isabella",
+          "surname": "FLORISSON",
+          "points": {
+            "wa_state_champs_2026": 1000,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1000
+        },
+        {
+          "rank": 8,
+          "firstname": "Georgie",
+          "surname": "O'CALLAGHAN",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 364
+            "vic_state_champs_2026": 1000,
+            "tas_state_champs_2026": 0
           },
-          "total": 364
+          "total": 1000
         },
         {
-          "rank": 16,
-          "firstname": "Sophie",
-          "surname": "LENNIE",
+          "rank": 11,
+          "firstname": "Sarah",
+          "surname": "CROSBEE",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 313,
-            "vic_state_champs_2026": 0
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 909,
+            "tas_state_champs_2026": 0
           },
-          "total": 313
+          "total": 909
         },
         {
-          "rank": 17,
+          "rank": 12,
+          "firstname": "Freja",
+          "surname": "BOOCOCK",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 833
+          },
+          "total": 833
+        },
+        {
+          "rank": 13,
           "firstname": "Mia",
           "surname": "CARMICHAEL",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 273
+            "vic_state_champs_2026": 273,
+            "tas_state_champs_2026": 500
           },
-          "total": 273
+          "total": 773
+        },
+        {
+          "rank": 14,
+          "firstname": "Nia",
+          "surname": "DAVEY",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 438,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 333
+          },
+          "total": 771
+        },
+        {
+          "rank": 15,
+          "firstname": "Khloe",
+          "surname": "SCHWARZER",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 563,
+            "vic_state_champs_2026": 182,
+            "tas_state_champs_2026": 0
+          },
+          "total": 745
+        },
+        {
+          "rank": 16,
+          "firstname": "Lilly",
+          "surname": "HENDRIE",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 500,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 500
+        },
+        {
+          "rank": 17,
+          "firstname": "Abigail",
+          "surname": "WATSON",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 364,
+            "tas_state_champs_2026": 0
+          },
+          "total": 364
         },
         {
           "rank": 18,
-          "firstname": "Lou",
-          "surname": "SMITH",
+          "firstname": "Sophie",
+          "surname": "LENNIE",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 250,
-            "vic_state_champs_2026": 0
+            "nsw_state_champs_2026": 313,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
-          "total": 250
+          "total": 313
         },
         {
           "rank": 19,
-          "firstname": "Erin",
-          "surname": "CLARK",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 188,
-            "vic_state_champs_2026": 0
-          },
-          "total": 188
-        },
-        {
-          "rank": 20,
-          "firstname": "Dominique",
-          "surname": "CALLAGHAN",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 125,
-            "vic_state_champs_2026": 0
-          },
-          "total": 125
-        },
-        {
-          "rank": 21,
           "firstname": "Lucy",
           "surname": "CARMICHAEL",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 91
+            "vic_state_champs_2026": 91,
+            "tas_state_champs_2026": 167
           },
-          "total": 91
+          "total": 258
+        },
+        {
+          "rank": 20,
+          "firstname": "Lou",
+          "surname": "SMITH",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 250,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 250
+        },
+        {
+          "rank": 21,
+          "firstname": "Erin",
+          "surname": "CLARK",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 188,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 188
         },
         {
           "rank": 22,
+          "firstname": "Dominique",
+          "surname": "CALLAGHAN",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 125,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 125
+        },
+        {
+          "rank": 23,
           "firstname": "Hannah",
           "surname": "CLARK",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 63,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 63
         }
@@ -2366,6 +3083,48 @@
               "points": 91
             }
           ]
+        },
+        "tas_state_champs_2026": {
+          "field_size": 6,
+          "n_used": 6,
+          "placings": [
+            {
+              "place": 1,
+              "firstname": "Claire",
+              "surname": "CLEMENTS",
+              "points": 1000
+            },
+            {
+              "place": 2,
+              "firstname": "Freja",
+              "surname": "BOOCOCK",
+              "points": 833
+            },
+            {
+              "place": 3,
+              "firstname": "Iona",
+              "surname": "MACQUEEN",
+              "points": 667
+            },
+            {
+              "place": 4,
+              "firstname": "Mia",
+              "surname": "CARMICHAEL",
+              "points": 500
+            },
+            {
+              "place": 5,
+              "firstname": "Nia",
+              "surname": "DAVEY",
+              "points": 333
+            },
+            {
+              "place": 6,
+              "firstname": "Lucy",
+              "surname": "CARMICHAEL",
+              "points": 167
+            }
+          ]
         }
       }
     },
@@ -2373,342 +3132,481 @@
       "standings": [
         {
           "rank": 1,
-          "firstname": "Lara",
-          "surname": "WYLIE",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 850,
-            "vic_state_champs_2026": 813
-          },
-          "total": 1663
-        },
-        {
-          "rank": 2,
-          "firstname": "Amelia",
-          "surname": "WATSON",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 750,
-            "vic_state_champs_2026": 688
-          },
-          "total": 1438
-        },
-        {
-          "rank": 3,
-          "firstname": "Madeline",
-          "surname": "BLACKLOCK",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 800,
-            "vic_state_champs_2026": 438
-          },
-          "total": 1238
-        },
-        {
-          "rank": 4,
-          "firstname": "Khloe",
-          "surname": "SCHWARZER",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 550,
-            "vic_state_champs_2026": 500
-          },
-          "total": 1050
-        },
-        {
-          "rank": 5,
-          "firstname": "Helena",
-          "surname": "DORE",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 450,
-            "vic_state_champs_2026": 563
-          },
-          "total": 1013
-        },
-        {
-          "rank": 6,
           "firstname": "Claire",
           "surname": "CLEMENTS",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 1000,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 1000
           },
-          "total": 1000
+          "total": 2000
         },
         {
-          "rank": 6,
-          "firstname": "Isabella",
-          "surname": "FLORISSON",
-          "points": {
-            "wa_state_champs_2026": 1000,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 0
-          },
-          "total": 1000
-        },
-        {
-          "rank": 6,
-          "firstname": "Sarah",
-          "surname": "CROSBEE",
+          "rank": 2,
+          "firstname": "Lara",
+          "surname": "WYLIE",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 1000
+            "nsw_state_champs_2026": 850,
+            "vic_state_champs_2026": 813,
+            "tas_state_champs_2026": 0
           },
-          "total": 1000
+          "total": 1663
         },
         {
-          "rank": 9,
-          "firstname": "Stella",
-          "surname": "DAVIES",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 900,
-            "vic_state_champs_2026": 63
-          },
-          "total": 963
-        },
-        {
-          "rank": 10,
-          "firstname": "Georgia",
-          "surname": "RANKIN",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 950,
-            "vic_state_champs_2026": 0
-          },
-          "total": 950
-        },
-        {
-          "rank": 11,
-          "firstname": "Ali",
-          "surname": "BERRYMAN",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 938
-          },
-          "total": 938
-        },
-        {
-          "rank": 12,
-          "firstname": "Georgie",
-          "surname": "O'CALLAGHAN",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 875
-          },
-          "total": 875
-        },
-        {
-          "rank": 13,
-          "firstname": "Abigail",
+          "rank": 3,
+          "firstname": "Amelia",
           "surname": "WATSON",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 750
+            "nsw_state_champs_2026": 750,
+            "vic_state_champs_2026": 688,
+            "tas_state_champs_2026": 0
           },
-          "total": 750
+          "total": 1438
         },
         {
-          "rank": 14,
-          "firstname": "Nia",
-          "surname": "DAVEY",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 700,
-            "vic_state_champs_2026": 0
-          },
-          "total": 700
-        },
-        {
-          "rank": 15,
-          "firstname": "Iona",
-          "surname": "MACQUEEN",
-          "points": {
-            "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 650,
-            "vic_state_champs_2026": 0
-          },
-          "total": 650
-        },
-        {
-          "rank": 16,
+          "rank": 4,
           "firstname": "Lucy",
           "surname": "CARMICHAEL",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 625
+            "vic_state_champs_2026": 625,
+            "tas_state_champs_2026": 714
           },
-          "total": 625
+          "total": 1339
         },
         {
-          "rank": 17,
-          "firstname": "Lilly",
-          "surname": "HENDRIE",
+          "rank": 5,
+          "firstname": "Iona",
+          "surname": "MACQUEEN",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 600,
-            "vic_state_champs_2026": 0
+            "nsw_state_champs_2026": 650,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 643
           },
-          "total": 600
+          "total": 1293
         },
         {
-          "rank": 18,
-          "firstname": "Sophie",
-          "surname": "LENNIE",
+          "rank": 6,
+          "firstname": "Nia",
+          "surname": "DAVEY",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 500,
-            "vic_state_champs_2026": 0
+            "nsw_state_champs_2026": 700,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 571
           },
-          "total": 500
+          "total": 1271
         },
         {
-          "rank": 19,
-          "firstname": "Scout",
-          "surname": "SMITH",
+          "rank": 7,
+          "firstname": "Madeline",
+          "surname": "BLACKLOCK",
           "points": {
             "wa_state_champs_2026": 0,
-            "nsw_state_champs_2026": 400,
-            "vic_state_champs_2026": 0
+            "nsw_state_champs_2026": 800,
+            "vic_state_champs_2026": 438,
+            "tas_state_champs_2026": 0
           },
-          "total": 400
+          "total": 1238
         },
         {
-          "rank": 20,
+          "rank": 8,
           "firstname": "Mia",
           "surname": "CARMICHAEL",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 375
+            "vic_state_champs_2026": 375,
+            "tas_state_champs_2026": 786
           },
-          "total": 375
+          "total": 1161
+        },
+        {
+          "rank": 9,
+          "firstname": "Khloe",
+          "surname": "SCHWARZER",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 550,
+            "vic_state_champs_2026": 500,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1050
+        },
+        {
+          "rank": 10,
+          "firstname": "Helena",
+          "surname": "DORE",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 450,
+            "vic_state_champs_2026": 563,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1013
+        },
+        {
+          "rank": 11,
+          "firstname": "Isabella",
+          "surname": "FLORISSON",
+          "points": {
+            "wa_state_champs_2026": 1000,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1000
+        },
+        {
+          "rank": 11,
+          "firstname": "Sarah",
+          "surname": "CROSBEE",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 1000,
+            "tas_state_champs_2026": 0
+          },
+          "total": 1000
+        },
+        {
+          "rank": 13,
+          "firstname": "Stella",
+          "surname": "DAVIES",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 900,
+            "vic_state_champs_2026": 63,
+            "tas_state_champs_2026": 0
+          },
+          "total": 963
+        },
+        {
+          "rank": 14,
+          "firstname": "Georgia",
+          "surname": "RANKIN",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 950,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 950
+        },
+        {
+          "rank": 15,
+          "firstname": "Ali",
+          "surname": "BERRYMAN",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 938,
+            "tas_state_champs_2026": 0
+          },
+          "total": 938
+        },
+        {
+          "rank": 16,
+          "firstname": "Fin",
+          "surname": "STEPHENSON",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 929
+          },
+          "total": 929
+        },
+        {
+          "rank": 17,
+          "firstname": "Georgie",
+          "surname": "O'CALLAGHAN",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 875,
+            "tas_state_champs_2026": 0
+          },
+          "total": 875
+        },
+        {
+          "rank": 18,
+          "firstname": "Freja",
+          "surname": "BOOCOCK",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 857
+          },
+          "total": 857
+        },
+        {
+          "rank": 19,
+          "firstname": "Abigail",
+          "surname": "WATSON",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 750,
+            "tas_state_champs_2026": 0
+          },
+          "total": 750
+        },
+        {
+          "rank": 20,
+          "firstname": "Lilly",
+          "surname": "HENDRIE",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 600,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 600
         },
         {
           "rank": 21,
+          "firstname": "Sophie",
+          "surname": "LENNIE",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 500,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 500
+        },
+        {
+          "rank": 21,
+          "firstname": "Viv",
+          "surname": "X",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 500
+          },
+          "total": 500
+        },
+        {
+          "rank": 23,
+          "firstname": "Sophie",
+          "surname": "KIPPAX",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 429
+          },
+          "total": 429
+        },
+        {
+          "rank": 24,
+          "firstname": "Scout",
+          "surname": "SMITH",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 400,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
+          },
+          "total": 400
+        },
+        {
+          "rank": 25,
+          "firstname": "Bronwyn",
+          "surname": "KIMBER",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 357
+          },
+          "total": 357
+        },
+        {
+          "rank": 26,
           "firstname": "Lou",
           "surname": "SMITH",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 350,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 350
         },
         {
-          "rank": 22,
+          "rank": 27,
           "firstname": "Elodie",
           "surname": "HAMMOND",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 313
+            "vic_state_champs_2026": 313,
+            "tas_state_champs_2026": 0
           },
           "total": 313
         },
         {
-          "rank": 23,
+          "rank": 28,
           "firstname": "Una",
           "surname": "FAHEY",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 300,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 300
         },
         {
-          "rank": 24,
+          "rank": 29,
+          "firstname": "Akiera",
+          "surname": "MARTIN",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 286
+          },
+          "total": 286
+        },
+        {
+          "rank": 30,
           "firstname": "Hannah",
           "surname": "CLARK",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 250,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 250
         },
         {
-          "rank": 24,
+          "rank": 30,
           "firstname": "Georgette",
           "surname": "DOHERTY",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 250
+            "vic_state_champs_2026": 250,
+            "tas_state_champs_2026": 0
           },
           "total": 250
         },
         {
-          "rank": 26,
+          "rank": 32,
+          "firstname": "Emily",
+          "surname": "CARTER",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 214
+          },
+          "total": 214
+        },
+        {
+          "rank": 33,
           "firstname": "Ali",
           "surname": "PARKER",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 200,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 200
         },
         {
-          "rank": 27,
+          "rank": 34,
           "firstname": "Erin",
           "surname": "GILDERDALE",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 188
+            "vic_state_champs_2026": 188,
+            "tas_state_champs_2026": 0
           },
           "total": 188
         },
         {
-          "rank": 28,
+          "rank": 35,
           "firstname": "Erin",
           "surname": "CLARK",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 150,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 150
         },
         {
-          "rank": 29,
+          "rank": 36,
+          "firstname": "Peggy",
+          "surname": "FOLDER",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 143
+          },
+          "total": 143
+        },
+        {
+          "rank": 37,
           "firstname": "Haz",
           "surname": "KERBER",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 0,
-            "vic_state_champs_2026": 125
+            "vic_state_champs_2026": 125,
+            "tas_state_champs_2026": 0
           },
           "total": 125
         },
         {
-          "rank": 30,
+          "rank": 38,
           "firstname": "Dominique",
           "surname": "CALLAGHAN",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 100,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 100
         },
         {
-          "rank": 31,
+          "rank": 39,
+          "firstname": "Olivia",
+          "surname": "Y",
+          "points": {
+            "wa_state_champs_2026": 0,
+            "nsw_state_champs_2026": 0,
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 71
+          },
+          "total": 71
+        },
+        {
+          "rank": 40,
           "firstname": "Tracy",
           "surname": "DEARHAM",
           "points": {
             "wa_state_champs_2026": 0,
             "nsw_state_champs_2026": 50,
-            "vic_state_champs_2026": 0
+            "vic_state_champs_2026": 0,
+            "tas_state_champs_2026": 0
           },
           "total": 50
         }
@@ -2953,6 +3851,96 @@
               "points": 63
             }
           ]
+        },
+        "tas_state_champs_2026": {
+          "field_size": 14,
+          "n_used": 14,
+          "placings": [
+            {
+              "place": 1,
+              "firstname": "Claire",
+              "surname": "CLEMENTS",
+              "points": 1000
+            },
+            {
+              "place": 2,
+              "firstname": "Fin",
+              "surname": "STEPHENSON",
+              "points": 929
+            },
+            {
+              "place": 3,
+              "firstname": "Freja",
+              "surname": "BOOCOCK",
+              "points": 857
+            },
+            {
+              "place": 4,
+              "firstname": "Mia",
+              "surname": "CARMICHAEL",
+              "points": 786
+            },
+            {
+              "place": 5,
+              "firstname": "Lucy",
+              "surname": "CARMICHAEL",
+              "points": 714
+            },
+            {
+              "place": 6,
+              "firstname": "Iona",
+              "surname": "MACQUEEN",
+              "points": 643
+            },
+            {
+              "place": 7,
+              "firstname": "Nia",
+              "surname": "DAVEY",
+              "points": 571
+            },
+            {
+              "place": 8,
+              "firstname": "Viv",
+              "surname": "X",
+              "points": 500
+            },
+            {
+              "place": 9,
+              "firstname": "Sophie",
+              "surname": "KIPPAX",
+              "points": 429
+            },
+            {
+              "place": 10,
+              "firstname": "Bronwyn",
+              "surname": "KIMBER",
+              "points": 357
+            },
+            {
+              "place": 11,
+              "firstname": "Akiera",
+              "surname": "MARTIN",
+              "points": 286
+            },
+            {
+              "place": 12,
+              "firstname": "Emily",
+              "surname": "CARTER",
+              "points": 214
+            },
+            {
+              "place": 13,
+              "firstname": "Peggy",
+              "surname": "FOLDER",
+              "points": 143
+            },
+            {
+              "place": 14,
+              "firstname": "Olivia",
+              "surname": "Y",
+              "points": 71
+            }
+          ]
         }
       }
     }
@@ -2966,6 +3954,14 @@
       "standings": [
         {
           "rank": 1,
+          "firstname": "Claire",
+          "surname": "CLEMENTS",
+          "c1": 1938,
+          "k1": 2000,
+          "avg": 1969
+        },
+        {
+          "rank": 2,
           "firstname": "Lara",
           "surname": "WYLIE",
           "c1": 1693,
@@ -2973,7 +3969,7 @@
           "avg": 1678
         },
         {
-          "rank": 2,
+          "rank": 3,
           "firstname": "Madeline",
           "surname": "BLACKLOCK",
           "c1": 1540,
@@ -2981,7 +3977,7 @@
           "avg": 1389
         },
         {
-          "rank": 3,
+          "rank": 4,
           "firstname": "Amelia",
           "surname": "WATSON",
           "c1": 1170,
@@ -2989,7 +3985,7 @@
           "avg": 1304
         },
         {
-          "rank": 4,
+          "rank": 5,
           "firstname": "Stella",
           "surname": "DAVIES",
           "c1": 1386,
@@ -2997,7 +3993,15 @@
           "avg": 1175
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "firstname": "Iona",
+          "surname": "MACQUEEN",
+          "c1": 1042,
+          "k1": 1293,
+          "avg": 1168
+        },
+        {
+          "rank": 7,
           "firstname": "Helena",
           "surname": "DORE",
           "c1": 1143,
@@ -3005,7 +4009,15 @@
           "avg": 1078
         },
         {
-          "rank": 6,
+          "rank": 8,
+          "firstname": "Nia",
+          "surname": "DAVEY",
+          "c1": 771,
+          "k1": 1271,
+          "avg": 1021
+        },
+        {
+          "rank": 9,
           "firstname": "Isabella",
           "surname": "FLORISSON",
           "c1": 1000,
@@ -3013,15 +4025,15 @@
           "avg": 1000
         },
         {
-          "rank": 7,
-          "firstname": "Claire",
-          "surname": "CLEMENTS",
-          "c1": 938,
-          "k1": 1000,
-          "avg": 969
+          "rank": 10,
+          "firstname": "Mia",
+          "surname": "CARMICHAEL",
+          "c1": 773,
+          "k1": 1161,
+          "avg": 967
         },
         {
-          "rank": 8,
+          "rank": 11,
           "firstname": "Sarah",
           "surname": "CROSBEE",
           "c1": 909,
@@ -3029,7 +4041,7 @@
           "avg": 955
         },
         {
-          "rank": 9,
+          "rank": 12,
           "firstname": "Georgie",
           "surname": "O'CALLAGHAN",
           "c1": 1000,
@@ -3037,7 +4049,7 @@
           "avg": 938
         },
         {
-          "rank": 10,
+          "rank": 13,
           "firstname": "Khloe",
           "surname": "SCHWARZER",
           "c1": 745,
@@ -3045,15 +4057,23 @@
           "avg": 898
         },
         {
-          "rank": 11,
-          "firstname": "Nia",
-          "surname": "DAVEY",
-          "c1": 438,
-          "k1": 700,
-          "avg": 569
+          "rank": 14,
+          "firstname": "Freja",
+          "surname": "BOOCOCK",
+          "c1": 833,
+          "k1": 857,
+          "avg": 845
         },
         {
-          "rank": 12,
+          "rank": 15,
+          "firstname": "Lucy",
+          "surname": "CARMICHAEL",
+          "c1": 258,
+          "k1": 1339,
+          "avg": 799
+        },
+        {
+          "rank": 16,
           "firstname": "Abigail",
           "surname": "WATSON",
           "c1": 364,
@@ -3061,7 +4081,7 @@
           "avg": 557
         },
         {
-          "rank": 13,
+          "rank": 17,
           "firstname": "Lilly",
           "surname": "HENDRIE",
           "c1": 500,
@@ -3069,15 +4089,7 @@
           "avg": 550
         },
         {
-          "rank": 14,
-          "firstname": "Iona",
-          "surname": "MACQUEEN",
-          "c1": 375,
-          "k1": 650,
-          "avg": 513
-        },
-        {
-          "rank": 15,
+          "rank": 18,
           "firstname": "Codie",
           "surname": "DAVIDSON",
           "c1": 1000,
@@ -3085,7 +4097,7 @@
           "avg": 500
         },
         {
-          "rank": 16,
+          "rank": 19,
           "firstname": "Georgia",
           "surname": "RANKIN",
           "c1": 0,
@@ -3093,7 +4105,7 @@
           "avg": 475
         },
         {
-          "rank": 17,
+          "rank": 20,
           "firstname": "Ali",
           "surname": "BERRYMAN",
           "c1": 0,
@@ -3101,7 +4113,15 @@
           "avg": 469
         },
         {
-          "rank": 18,
+          "rank": 21,
+          "firstname": "Fin",
+          "surname": "STEPHENSON",
+          "c1": 0,
+          "k1": 929,
+          "avg": 465
+        },
+        {
+          "rank": 22,
           "firstname": "Sophie",
           "surname": "LENNIE",
           "c1": 313,
@@ -3109,23 +4129,7 @@
           "avg": 407
         },
         {
-          "rank": 19,
-          "firstname": "Lucy",
-          "surname": "CARMICHAEL",
-          "c1": 91,
-          "k1": 625,
-          "avg": 358
-        },
-        {
-          "rank": 20,
-          "firstname": "Mia",
-          "surname": "CARMICHAEL",
-          "c1": 273,
-          "k1": 375,
-          "avg": 324
-        },
-        {
-          "rank": 21,
+          "rank": 23,
           "firstname": "Lou",
           "surname": "SMITH",
           "c1": 250,
@@ -3133,7 +4137,23 @@
           "avg": 300
         },
         {
-          "rank": 22,
+          "rank": 24,
+          "firstname": "Viv",
+          "surname": "X",
+          "c1": 0,
+          "k1": 500,
+          "avg": 250
+        },
+        {
+          "rank": 25,
+          "firstname": "Sophie",
+          "surname": "KIPPAX",
+          "c1": 0,
+          "k1": 429,
+          "avg": 215
+        },
+        {
+          "rank": 26,
           "firstname": "Scout",
           "surname": "SMITH",
           "c1": 0,
@@ -3141,7 +4161,15 @@
           "avg": 200
         },
         {
-          "rank": 23,
+          "rank": 27,
+          "firstname": "Bronwyn",
+          "surname": "KIMBER",
+          "c1": 0,
+          "k1": 357,
+          "avg": 179
+        },
+        {
+          "rank": 28,
           "firstname": "Erin",
           "surname": "CLARK",
           "c1": 188,
@@ -3149,7 +4177,7 @@
           "avg": 169
         },
         {
-          "rank": 24,
+          "rank": 29,
           "firstname": "Hannah",
           "surname": "CLARK",
           "c1": 63,
@@ -3157,7 +4185,7 @@
           "avg": 157
         },
         {
-          "rank": 24,
+          "rank": 29,
           "firstname": "Elodie",
           "surname": "HAMMOND",
           "c1": 0,
@@ -3165,7 +4193,7 @@
           "avg": 157
         },
         {
-          "rank": 26,
+          "rank": 31,
           "firstname": "Una",
           "surname": "FAHEY",
           "c1": 0,
@@ -3173,7 +4201,15 @@
           "avg": 150
         },
         {
-          "rank": 27,
+          "rank": 32,
+          "firstname": "Akiera",
+          "surname": "MARTIN",
+          "c1": 0,
+          "k1": 286,
+          "avg": 143
+        },
+        {
+          "rank": 33,
           "firstname": "Georgette",
           "surname": "DOHERTY",
           "c1": 0,
@@ -3181,7 +4217,7 @@
           "avg": 125
         },
         {
-          "rank": 28,
+          "rank": 34,
           "firstname": "Dominique",
           "surname": "CALLAGHAN",
           "c1": 125,
@@ -3189,7 +4225,15 @@
           "avg": 113
         },
         {
-          "rank": 29,
+          "rank": 35,
+          "firstname": "Emily",
+          "surname": "CARTER",
+          "c1": 0,
+          "k1": 214,
+          "avg": 107
+        },
+        {
+          "rank": 36,
           "firstname": "Ali",
           "surname": "PARKER",
           "c1": 0,
@@ -3197,7 +4241,7 @@
           "avg": 100
         },
         {
-          "rank": 30,
+          "rank": 37,
           "firstname": "Erin",
           "surname": "GILDERDALE",
           "c1": 0,
@@ -3205,7 +4249,15 @@
           "avg": 94
         },
         {
-          "rank": 31,
+          "rank": 38,
+          "firstname": "Peggy",
+          "surname": "FOLDER",
+          "c1": 0,
+          "k1": 143,
+          "avg": 72
+        },
+        {
+          "rank": 39,
           "firstname": "Haz",
           "surname": "KERBER",
           "c1": 0,
@@ -3213,7 +4265,15 @@
           "avg": 63
         },
         {
-          "rank": 32,
+          "rank": 40,
+          "firstname": "Olivia",
+          "surname": "Y",
+          "c1": 0,
+          "k1": 71,
+          "avg": 36
+        },
+        {
+          "rank": 41,
           "firstname": "Tracy",
           "surname": "DEARHAM",
           "c1": 0,
@@ -3246,6 +4306,14 @@
         },
         {
           "rank": 3,
+          "firstname": "Sam",
+          "surname": "LINDUS",
+          "c1": 1307,
+          "k1": 1389,
+          "avg": 1348
+        },
+        {
+          "rank": 4,
           "firstname": "Alex",
           "surname": "XU",
           "c1": 1035,
@@ -3253,7 +4321,7 @@
           "avg": 1264
         },
         {
-          "rank": 4,
+          "rank": 5,
           "firstname": "Daniel",
           "surname": "ELLUL",
           "c1": 1049,
@@ -3261,7 +4329,15 @@
           "avg": 1222
         },
         {
-          "rank": 5,
+          "rank": 6,
+          "firstname": "Ari",
+          "surname": "DAVEY",
+          "c1": 930,
+          "k1": 1499,
+          "avg": 1215
+        },
+        {
+          "rank": 7,
           "firstname": "Archie",
           "surname": "NELSON",
           "c1": 1622,
@@ -3269,7 +4345,7 @@
           "avg": 1142
         },
         {
-          "rank": 6,
+          "rank": 8,
           "firstname": "Nick",
           "surname": "HARRIS",
           "c1": 1026,
@@ -3277,7 +4353,7 @@
           "avg": 1006
         },
         {
-          "rank": 7,
+          "rank": 9,
           "firstname": "Joshua",
           "surname": "FAIRBANK",
           "c1": 899,
@@ -3285,7 +4361,15 @@
           "avg": 1000
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "firstname": "Hamish",
+          "surname": "DALZIEL",
+          "c1": 1000,
+          "k1": 1000,
+          "avg": 1000
+        },
+        {
+          "rank": 11,
           "firstname": "Ben",
           "surname": "ROSS",
           "c1": 1000,
@@ -3293,7 +4377,7 @@
           "avg": 988
         },
         {
-          "rank": 9,
+          "rank": 12,
           "firstname": "Hunter",
           "surname": "FLORISSON",
           "c1": 1000,
@@ -3301,7 +4385,7 @@
           "avg": 950
         },
         {
-          "rank": 10,
+          "rank": 13,
           "firstname": "Riley",
           "surname": "GALEA",
           "c1": 0,
@@ -3309,7 +4393,7 @@
           "avg": 909
         },
         {
-          "rank": 11,
+          "rank": 14,
           "firstname": "Rhys",
           "surname": "MCRAE",
           "c1": 800,
@@ -3317,7 +4401,15 @@
           "avg": 900
         },
         {
-          "rank": 12,
+          "rank": 15,
+          "firstname": "Munro",
+          "surname": "MACQUEEN",
+          "c1": 0,
+          "k1": 1756,
+          "avg": 878
+        },
+        {
+          "rank": 16,
           "firstname": "Dominic",
           "surname": "CURTIN",
           "c1": 917,
@@ -3325,7 +4417,7 @@
           "avg": 838
         },
         {
-          "rank": 13,
+          "rank": 17,
           "firstname": "Zack",
           "surname": "KYSELA",
           "c1": 737,
@@ -3333,7 +4425,15 @@
           "avg": 819
         },
         {
-          "rank": 14,
+          "rank": 18,
+          "firstname": "Leith",
+          "surname": "WAKEFIELD",
+          "c1": 544,
+          "k1": 1088,
+          "avg": 816
+        },
+        {
+          "rank": 19,
           "firstname": "Louis",
           "surname": "KUEK",
           "c1": 684,
@@ -3341,15 +4441,15 @@
           "avg": 805
         },
         {
-          "rank": 15,
-          "firstname": "Sam",
+          "rank": 20,
+          "firstname": "Dave",
           "surname": "LINDUS",
-          "c1": 474,
-          "k1": 550,
-          "avg": 512
+          "c1": 0,
+          "k1": 1317,
+          "avg": 659
         },
         {
-          "rank": 16,
+          "rank": 21,
           "firstname": "Oliver",
           "surname": "ABBOTT",
           "c1": 600,
@@ -3357,7 +4457,7 @@
           "avg": 500
         },
         {
-          "rank": 16,
+          "rank": 21,
           "firstname": "Timothy",
           "surname": "ANDERSON",
           "c1": 0,
@@ -3365,15 +4465,7 @@
           "avg": 500
         },
         {
-          "rank": 18,
-          "firstname": "Ari",
-          "surname": "DAVEY",
-          "c1": 263,
-          "k1": 725,
-          "avg": 494
-        },
-        {
-          "rank": 19,
+          "rank": 23,
           "firstname": "Benjamin",
           "surname": "POPE",
           "c1": 0,
@@ -3381,7 +4473,7 @@
           "avg": 485
         },
         {
-          "rank": 20,
+          "rank": 24,
           "firstname": "Tristan",
           "surname": "CARTER",
           "c1": 947,
@@ -3389,7 +4481,15 @@
           "avg": 474
         },
         {
-          "rank": 21,
+          "rank": 25,
+          "firstname": "Jake",
+          "surname": "WHERRETT",
+          "c1": 0,
+          "k1": 935,
+          "avg": 468
+        },
+        {
+          "rank": 26,
           "firstname": "Oscar",
           "surname": "CAPES",
           "c1": 579,
@@ -3397,7 +4497,7 @@
           "avg": 465
         },
         {
-          "rank": 22,
+          "rank": 27,
           "firstname": "Merle",
           "surname": "LONG",
           "c1": 0,
@@ -3405,7 +4505,15 @@
           "avg": 455
         },
         {
-          "rank": 23,
+          "rank": 28,
+          "firstname": "Matt",
+          "surname": "DALZIEL",
+          "c1": 0,
+          "k1": 903,
+          "avg": 452
+        },
+        {
+          "rank": 29,
           "firstname": "James",
           "surname": "STAMP",
           "c1": 0,
@@ -3413,7 +4521,15 @@
           "avg": 440
         },
         {
-          "rank": 24,
+          "rank": 30,
+          "firstname": "Tim",
+          "surname": "WHERRETT",
+          "c1": 0,
+          "k1": 871,
+          "avg": 436
+        },
+        {
+          "rank": 31,
           "firstname": "Angus",
           "surname": "THOMPSON",
           "c1": 0,
@@ -3421,7 +4537,7 @@
           "avg": 424
         },
         {
-          "rank": 25,
+          "rank": 32,
           "firstname": "Alexander",
           "surname": "REDLICH",
           "c1": 842,
@@ -3429,7 +4545,15 @@
           "avg": 421
         },
         {
-          "rank": 26,
+          "rank": 33,
+          "firstname": "Stewart",
+          "surname": "BENNETT",
+          "c1": 0,
+          "k1": 806,
+          "avg": 403
+        },
+        {
+          "rank": 34,
           "firstname": "Anton",
           "surname": "KING",
           "c1": 53,
@@ -3437,7 +4561,7 @@
           "avg": 402
         },
         {
-          "rank": 27,
+          "rank": 35,
           "firstname": "Vojtech",
           "surname": "PETRICEK",
           "c1": 0,
@@ -3445,7 +4569,7 @@
           "avg": 400
         },
         {
-          "rank": 27,
+          "rank": 35,
           "firstname": "Kingston",
           "surname": "STODDART",
           "c1": 0,
@@ -3453,7 +4577,7 @@
           "avg": 400
         },
         {
-          "rank": 27,
+          "rank": 35,
           "firstname": "Mark",
           "surname": "NICHOLDS",
           "c1": 0,
@@ -3461,7 +4585,7 @@
           "avg": 400
         },
         {
-          "rank": 30,
+          "rank": 38,
           "firstname": "William",
           "surname": "CASSERLEY",
           "c1": 333,
@@ -3469,15 +4593,7 @@
           "avg": 394
         },
         {
-          "rank": 30,
-          "firstname": "Munro",
-          "surname": "MACQUEEN",
-          "c1": 0,
-          "k1": 788,
-          "avg": 394
-        },
-        {
-          "rank": 32,
+          "rank": 39,
           "firstname": "Andrew",
           "surname": "STAMP",
           "c1": 0,
@@ -3485,7 +4601,7 @@
           "avg": 388
         },
         {
-          "rank": 33,
+          "rank": 40,
           "firstname": "Robert",
           "surname": "MCCONNELL",
           "c1": 105,
@@ -3493,7 +4609,15 @@
           "avg": 378
         },
         {
-          "rank": 34,
+          "rank": 41,
+          "firstname": "Dougal",
+          "surname": "FOLDER",
+          "c1": 0,
+          "k1": 710,
+          "avg": 355
+        },
+        {
+          "rank": 42,
           "firstname": "David",
           "surname": "BURDETT",
           "c1": 0,
@@ -3501,7 +4625,7 @@
           "avg": 350
         },
         {
-          "rank": 34,
+          "rank": 42,
           "firstname": "Daniel",
           "surname": "SHAMIEH",
           "c1": 0,
@@ -3509,7 +4633,7 @@
           "avg": 350
         },
         {
-          "rank": 36,
+          "rank": 44,
           "firstname": "Bradley",
           "surname": "WOOD",
           "c1": 0,
@@ -3517,15 +4641,23 @@
           "avg": 349
         },
         {
-          "rank": 37,
-          "firstname": "Leith",
+          "rank": 45,
+          "firstname": "Pippin",
           "surname": "WAKEFIELD",
-          "c1": 211,
-          "k1": 475,
-          "avg": 343
+          "c1": 167,
+          "k1": 516,
+          "avg": 342
         },
         {
-          "rank": 38,
+          "rank": 46,
+          "firstname": "Andrew",
+          "surname": "WAKEFIELD",
+          "c1": 0,
+          "k1": 677,
+          "avg": 339
+        },
+        {
+          "rank": 47,
           "firstname": "Maximus",
           "surname": "KARAMZALIS",
           "c1": 0,
@@ -3533,7 +4665,15 @@
           "avg": 338
         },
         {
-          "rank": 39,
+          "rank": 48,
+          "firstname": "Christopher",
+          "surname": "NOBLE",
+          "c1": 0,
+          "k1": 645,
+          "avg": 323
+        },
+        {
+          "rank": 49,
           "firstname": "Luca",
           "surname": "FAELIS",
           "c1": 0,
@@ -3541,7 +4681,15 @@
           "avg": 313
         },
         {
-          "rank": 40,
+          "rank": 50,
+          "firstname": "Keith",
+          "surname": "MACQUEEN",
+          "c1": 0,
+          "k1": 613,
+          "avg": 307
+        },
+        {
+          "rank": 51,
           "firstname": "Chris",
           "surname": "TUBB",
           "c1": 0,
@@ -3549,7 +4697,7 @@
           "avg": 303
         },
         {
-          "rank": 41,
+          "rank": 52,
           "firstname": "Cody",
           "surname": "POPE",
           "c1": 0,
@@ -3557,7 +4705,7 @@
           "avg": 300
         },
         {
-          "rank": 41,
+          "rank": 52,
           "firstname": "Alexander",
           "surname": "ELLUL",
           "c1": 0,
@@ -3565,7 +4713,7 @@
           "avg": 300
         },
         {
-          "rank": 43,
+          "rank": 54,
           "firstname": "Vinnie",
           "surname": "DURKIN",
           "c1": 250,
@@ -3573,15 +4721,15 @@
           "avg": 292
         },
         {
-          "rank": 44,
-          "firstname": "Dave",
-          "surname": "LINDUS",
+          "rank": 55,
+          "firstname": "John",
+          "surname": "BOROJEVIC",
           "c1": 0,
-          "k1": 575,
-          "avg": 288
+          "k1": 548,
+          "avg": 274
         },
         {
-          "rank": 45,
+          "rank": 56,
           "firstname": "Kevin",
           "surname": "SONGBERG",
           "c1": 0,
@@ -3589,7 +4737,7 @@
           "avg": 258
         },
         {
-          "rank": 46,
+          "rank": 57,
           "firstname": "Bevan",
           "surname": "DASHWOOD",
           "c1": 0,
@@ -3597,7 +4745,7 @@
           "avg": 250
         },
         {
-          "rank": 46,
+          "rank": 57,
           "firstname": "Louis",
           "surname": "VARTESI",
           "c1": 400,
@@ -3605,7 +4753,31 @@
           "avg": 250
         },
         {
-          "rank": 48,
+          "rank": 57,
+          "firstname": "Peter",
+          "surname": "ECKHARDT",
+          "c1": 500,
+          "k1": 0,
+          "avg": 250
+        },
+        {
+          "rank": 60,
+          "firstname": "Ashley",
+          "surname": "NOBLE",
+          "c1": 0,
+          "k1": 484,
+          "avg": 242
+        },
+        {
+          "rank": 61,
+          "firstname": "Russell",
+          "surname": "HORTON",
+          "c1": 0,
+          "k1": 452,
+          "avg": 226
+        },
+        {
+          "rank": 62,
           "firstname": "Tristan",
           "surname": "SPEED",
           "c1": 0,
@@ -3613,7 +4785,7 @@
           "avg": 225
         },
         {
-          "rank": 49,
+          "rank": 63,
           "firstname": "Keo",
           "surname": "DURKIN",
           "c1": 167,
@@ -3621,7 +4793,7 @@
           "avg": 220
         },
         {
-          "rank": 50,
+          "rank": 64,
           "firstname": "James",
           "surname": "HAMMOND",
           "c1": 0,
@@ -3629,7 +4801,15 @@
           "avg": 213
         },
         {
-          "rank": 51,
+          "rank": 65,
+          "firstname": "Oliver",
+          "surname": "CARMICHAEL",
+          "c1": 0,
+          "k1": 419,
+          "avg": 210
+        },
+        {
+          "rank": 66,
           "firstname": "Chris",
           "surname": "RUNTING",
           "c1": 0,
@@ -3637,7 +4817,7 @@
           "avg": 200
         },
         {
-          "rank": 52,
+          "rank": 67,
           "firstname": "Brock",
           "surname": "FLOWERS",
           "c1": 0,
@@ -3645,7 +4825,15 @@
           "avg": 197
         },
         {
-          "rank": 53,
+          "rank": 68,
+          "firstname": "Scott",
+          "surname": "TAYLOR",
+          "c1": 0,
+          "k1": 387,
+          "avg": 194
+        },
+        {
+          "rank": 69,
           "firstname": "Scott",
           "surname": "WILLIAMS",
           "c1": 0,
@@ -3653,7 +4841,7 @@
           "avg": 182
         },
         {
-          "rank": 54,
+          "rank": 70,
           "firstname": "Michael",
           "surname": "LAU GOOEY",
           "c1": 158,
@@ -3661,7 +4849,15 @@
           "avg": 179
         },
         {
-          "rank": 55,
+          "rank": 71,
+          "firstname": "Hugo",
+          "surname": "CLARK",
+          "c1": 0,
+          "k1": 355,
+          "avg": 178
+        },
+        {
+          "rank": 72,
           "firstname": "Ned",
           "surname": "MIDDLETON",
           "c1": 0,
@@ -3669,7 +4865,15 @@
           "avg": 163
         },
         {
-          "rank": 56,
+          "rank": 73,
+          "firstname": "Jonathan",
+          "surname": "KNOX",
+          "c1": 0,
+          "k1": 323,
+          "avg": 162
+        },
+        {
+          "rank": 74,
           "firstname": "Paul",
           "surname": "MOSES",
           "c1": 0,
@@ -3677,7 +4881,7 @@
           "avg": 152
         },
         {
-          "rank": 57,
+          "rank": 75,
           "firstname": "Terry",
           "surname": "BOLLAND",
           "c1": 0,
@@ -3685,7 +4889,7 @@
           "avg": 150
         },
         {
-          "rank": 57,
+          "rank": 75,
           "firstname": "Xander",
           "surname": "BELL",
           "c1": 0,
@@ -3693,7 +4897,7 @@
           "avg": 150
         },
         {
-          "rank": 59,
+          "rank": 77,
           "firstname": "Hugo",
           "surname": "GILES",
           "c1": 83,
@@ -3701,7 +4905,15 @@
           "avg": 148
         },
         {
-          "rank": 60,
+          "rank": 78,
+          "firstname": "Jonti",
+          "surname": "HOUSE",
+          "c1": 0,
+          "k1": 290,
+          "avg": 145
+        },
+        {
+          "rank": 79,
           "firstname": "Simon",
           "surname": "WATSON",
           "c1": 0,
@@ -3709,7 +4921,15 @@
           "avg": 138
         },
         {
-          "rank": 61,
+          "rank": 80,
+          "firstname": "Paul",
+          "surname": "DAVEY",
+          "c1": 0,
+          "k1": 258,
+          "avg": 129
+        },
+        {
+          "rank": 81,
           "firstname": "Elliot",
           "surname": "HORAN",
           "c1": 0,
@@ -3717,7 +4937,7 @@
           "avg": 125
         },
         {
-          "rank": 62,
+          "rank": 82,
           "firstname": "Myles",
           "surname": "FLOWERS",
           "c1": 0,
@@ -3725,7 +4945,7 @@
           "avg": 121
         },
         {
-          "rank": 63,
+          "rank": 83,
           "firstname": "Andre",
           "surname": "GARFI",
           "c1": 0,
@@ -3733,7 +4953,15 @@
           "avg": 113
         },
         {
-          "rank": 64,
+          "rank": 83,
+          "firstname": "Luke",
+          "surname": "BENNETT",
+          "c1": 0,
+          "k1": 226,
+          "avg": 113
+        },
+        {
+          "rank": 85,
           "firstname": "Patrick",
           "surname": "XU",
           "c1": 0,
@@ -3741,7 +4969,7 @@
           "avg": 106
         },
         {
-          "rank": 65,
+          "rank": 86,
           "firstname": "Glen",
           "surname": "SMITH",
           "c1": 0,
@@ -3749,7 +4977,15 @@
           "avg": 100
         },
         {
-          "rank": 66,
+          "rank": 87,
+          "firstname": "Ned",
+          "surname": "ROWDEN",
+          "c1": 0,
+          "k1": 194,
+          "avg": 97
+        },
+        {
+          "rank": 88,
           "firstname": "Warwick",
           "surname": "CHATE",
           "c1": 0,
@@ -3757,7 +4993,7 @@
           "avg": 91
         },
         {
-          "rank": 67,
+          "rank": 89,
           "firstname": "Otis",
           "surname": "HAMMOND",
           "c1": 0,
@@ -3765,7 +5001,15 @@
           "avg": 88
         },
         {
-          "rank": 68,
+          "rank": 90,
+          "firstname": "Archie",
+          "surname": "CLARK",
+          "c1": 0,
+          "k1": 161,
+          "avg": 81
+        },
+        {
+          "rank": 91,
           "firstname": "Matt",
           "surname": "DURKIN",
           "c1": 0,
@@ -3773,7 +5017,15 @@
           "avg": 76
         },
         {
-          "rank": 69,
+          "rank": 92,
+          "firstname": "Philip",
+          "surname": "SCOTT",
+          "c1": 0,
+          "k1": 129,
+          "avg": 65
+        },
+        {
+          "rank": 93,
           "firstname": "Ben",
           "surname": "PATRICK",
           "c1": 0,
@@ -3781,7 +5033,7 @@
           "avg": 63
         },
         {
-          "rank": 70,
+          "rank": 94,
           "firstname": "Jye",
           "surname": "DEAVES",
           "c1": 0,
@@ -3789,7 +5041,7 @@
           "avg": 61
         },
         {
-          "rank": 71,
+          "rank": 95,
           "firstname": "Josh",
           "surname": "FRASER",
           "c1": 0,
@@ -3797,7 +5049,15 @@
           "avg": 50
         },
         {
-          "rank": 72,
+          "rank": 96,
+          "firstname": "Struan",
+          "surname": "MACQUEEN",
+          "c1": 0,
+          "k1": 97,
+          "avg": 49
+        },
+        {
+          "rank": 97,
           "firstname": "Reilly",
           "surname": "LACHMANN",
           "c1": 0,
@@ -3805,7 +5065,7 @@
           "avg": 46
         },
         {
-          "rank": 73,
+          "rank": 98,
           "firstname": "Oliver",
           "surname": "THACKWRAY",
           "c1": 0,
@@ -3813,7 +5073,15 @@
           "avg": 38
         },
         {
-          "rank": 74,
+          "rank": 99,
+          "firstname": "Ewan",
+          "surname": "WAKEFIELD",
+          "c1": 0,
+          "k1": 65,
+          "avg": 33
+        },
+        {
+          "rank": 100,
           "firstname": "Julian",
           "surname": "PATRICK",
           "c1": 0,
@@ -3821,7 +5089,15 @@
           "avg": 25
         },
         {
-          "rank": 75,
+          "rank": 101,
+          "firstname": "Daniel",
+          "surname": "KIPPAX",
+          "c1": 0,
+          "k1": 32,
+          "avg": 16
+        },
+        {
+          "rank": 102,
           "firstname": "Zac",
           "surname": "WILLIAMS",
           "c1": 0,

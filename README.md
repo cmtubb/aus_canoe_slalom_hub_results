@@ -182,6 +182,8 @@ A `place` of `null` leaves the paddler out of the points, and out of N.
    'Rhys MCRAE' == 'Rhys MACRAE' ?
    ```
    If they are the same person, fix the spelling in the race file and re-run.
+
+   It first checks each race file against the format above, and stops with a list of problems if one doesn't match (e.g. a run with neither a `time` nor a `status`). The unit tests check every race file in every season the same way. If the page itself fails to show some results, it says so in place of the results, and the full error is in the browser console.
 4. Check the page locally (see below).
 5. Commit and push. GitHub Pages updates the live site.
 

@@ -36,7 +36,7 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-06",
       "scaling": 1.0,
-      "results": null 
+      "results": "tas_state_champs_2026.json" 
     },
     {
       "id": "age_nationals_2026",

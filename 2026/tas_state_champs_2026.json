@@ -1,0 +1,3349 @@
+{
+  "id": "tas_state_champs_2026",
+  "venue": "Gretna, Tasmania",
+  "format": "best_of_two",
+  "source": "Tas_Champs_2026_by.xml",
+  "classes": {
+    "C1M": [
+      {
+        "bib": 24,
+        "firstname": "Pippin",
+        "surname": "WAKEFIELD",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U12",
+        "runs": [
+          {
+            "time": 168.76,
+            "penalty": 6,
+            "gates": [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 180.06,
+            "penalty": 8,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 31,
+        "firstname": "Leith",
+        "surname": "WAKEFIELD",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 148.05,
+            "penalty": 6,
+            "gates": [
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 159.49,
+            "penalty": 6,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 32,
+        "firstname": "Ari",
+        "surname": "DAVEY",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 142.65,
+            "penalty": 104,
+            "gates": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              50,
+              50,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 135.32,
+            "penalty": 6,
+            "gates": [
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 34,
+        "firstname": "Sam",
+        "surname": "LINDUS",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 127.48,
+            "penalty": 8,
+            "gates": [
+              0,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 150.9,
+            "penalty": 56,
+            "gates": [
+              0,
+              0,
+              50,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 37,
+        "firstname": "Hamish",
+        "surname": "DALZIEL",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U23",
+        "runs": [
+          {
+            "time": 125.44,
+            "penalty": 4,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 124.7,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 49,
+        "firstname": "Peter",
+        "surname": "ECKHARDT",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Legends",
+        "runs": [
+          {
+            "time": 148.93,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 145.87,
+            "penalty": 6,
+            "gates": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "K1M": [
+      {
+        "bib": 20,
+        "firstname": "Ewan",
+        "surname": "WAKEFIELD",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U12",
+        "runs": [
+          {
+            "time": 224.45,
+            "penalty": 158,
+            "gates": [
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              50,
+              0,
+              0,
+              0,
+              0,
+              0,
+              50,
+              50,
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "time": 239.63,
+            "penalty": 166,
+            "gates": [
+              2,
+              50,
+              2,
+              0,
+              2,
+              50,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              50,
+              0,
+              2,
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 21,
+        "firstname": "Struan",
+        "surname": "MACQUEEN",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U12",
+        "runs": [
+          {
+            "time": 206.8,
+            "penalty": 104,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              50,
+              50,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 216.59,
+            "penalty": 206,
+            "gates": [
+              2,
+              50,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              50,
+              0,
+              50,
+              50,
+              0,
+              0,
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 22,
+        "firstname": "Luke",
+        "surname": "BENNETT",
+        "club": "DCC",
+        "state": "",
+        "age_category": "U12",
+        "runs": [
+          {
+            "time": 199.87,
+            "penalty": 12,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 195.97,
+            "penalty": 58,
+            "gates": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              50,
+              0,
+              0,
+              0,
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 23,
+        "firstname": "Ned",
+        "surname": "ROWDEN",
+        "club": "TCC",
+        "state": "",
+        "age_category": "U12",
+        "runs": [
+          {
+            "time": 207.01,
+            "penalty": 106,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              50,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              50,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 206.17,
+            "penalty": 6,
+            "gates": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 24,
+        "firstname": "Pippin",
+        "surname": "WAKEFIELD",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U12",
+        "runs": [
+          {
+            "time": 151.82,
+            "penalty": 8,
+            "gates": [
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 151.2,
+            "penalty": 2,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 25,
+        "firstname": "Oliver",
+        "surname": "CARMICHAEL",
+        "club": "DCC",
+        "state": "",
+        "age_category": "U14",
+        "runs": [
+          {
+            "time": 158.61,
+            "penalty": 6,
+            "gates": [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "time": 169.25,
+            "penalty": 8,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 26,
+        "firstname": "Archie",
+        "surname": "CLARK",
+        "club": "DCC",
+        "state": "",
+        "age_category": "U14",
+        "runs": [
+          {
+            "time": 197.4,
+            "penalty": 104,
+            "gates": [
+              0,
+              2,
+              0,
+              0,
+              50,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              50,
+              0,
+              0,
+              2,
+              0
+            ]
+          },
+          {
+            "time": 190.83,
+            "penalty": 52,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              50,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 27,
+        "firstname": "Christopher",
+        "surname": "NOBLE",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U14",
+        "runs": [
+          {
+            "time": 141.82,
+            "penalty": 12,
+            "gates": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 139.55,
+            "penalty": 6,
+            "gates": [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 28,
+        "firstname": "Hugo",
+        "surname": "CLARK",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 173.54,
+            "penalty": 8,
+            "gates": [
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 196.22,
+            "penalty": 8,
+            "gates": [
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 29,
+        "firstname": "Dougal",
+        "surname": "FOLDER",
+        "club": "TCC",
+        "state": "",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 133.93,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 130.36,
+            "penalty": 6,
+            "gates": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 30,
+        "firstname": "Jonti",
+        "surname": "HOUSE",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 171.27,
+            "penalty": 14,
+            "gates": [
+              2,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 189.09,
+            "penalty": 58,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              50,
+              2,
+              0,
+              0,
+              0,
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 31,
+        "firstname": "Leith",
+        "surname": "WAKEFIELD",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 140.77,
+            "penalty": 6,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 141.38,
+            "penalty": 56,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              50,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 32,
+        "firstname": "Ari",
+        "surname": "DAVEY",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 122.42,
+            "penalty": 4,
+            "gates": [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 120.21,
+            "penalty": 2,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 33,
+        "firstname": "Dave",
+        "surname": "LINDUS",
+        "club": "DCC",
+        "state": "",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 122.83,
+            "penalty": 2,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 121.31,
+            "penalty": 6,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 34,
+        "firstname": "Sam",
+        "surname": "LINDUS",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 118.33,
+            "penalty": 2,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 122.67,
+            "penalty": 6,
+            "gates": [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 35,
+        "firstname": "Munro",
+        "surname": "MACQUEEN",
+        "club": "DCC",
+        "state": "",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 108.62,
+            "penalty": 6,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 107.95,
+            "penalty": 2,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 36,
+        "firstname": "Jake",
+        "surname": "WHERRETT",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U18",
+        "runs": [
+          {
+            "time": 113.03,
+            "penalty": 12,
+            "gates": [
+              2,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 109.43,
+            "penalty": 2,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 37,
+        "firstname": "Hamish",
+        "surname": "DALZIEL",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U23",
+        "runs": [
+          {
+            "time": 103.87,
+            "penalty": 8,
+            "gates": [
+              2,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 105.6,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 38,
+        "firstname": "Scott",
+        "surname": "TAYLOR",
+        "club": "BRGC",
+        "state": "",
+        "age_category": "Masters",
+        "runs": [
+          {
+            "time": 159.29,
+            "penalty": 10,
+            "gates": [
+              2,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 160.17,
+            "penalty": 6,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 39,
+        "firstname": "Stewart",
+        "surname": "BENNETT",
+        "club": "DCC",
+        "state": "",
+        "age_category": "Masters",
+        "runs": [
+          {
+            "time": 118.55,
+            "penalty": 8,
+            "gates": [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 118.02,
+            "penalty": 4,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 40,
+        "firstname": "Mathew",
+        "surname": "FRENCH",
+        "club": "DCC",
+        "state": "",
+        "age_category": "Veterans",
+        "runs": [
+          {
+            "status": "DNS"
+          },
+          {
+            "status": "DNS"
+          }
+        ]
+      },
+      {
+        "bib": 41,
+        "firstname": "Keith",
+        "surname": "MACQUEEN",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Veterans",
+        "runs": [
+          {
+            "time": 144.84,
+            "penalty": 2,
+            "gates": [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 142.77,
+            "penalty": 4,
+            "gates": [
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 42,
+        "firstname": "Tim",
+        "surname": "WHERRETT",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Veterans",
+        "runs": [
+          {
+            "time": 121.5,
+            "penalty": 4,
+            "gates": [
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 119.08,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 43,
+        "firstname": "Ashley",
+        "surname": "NOBLE",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Veterans",
+        "runs": [
+          {
+            "time": 173.84,
+            "penalty": 4,
+            "gates": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 151.64,
+            "penalty": 4,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 44,
+        "firstname": "Philip",
+        "surname": "SCOTT",
+        "club": "TCC",
+        "state": "",
+        "age_category": "Veterans",
+        "runs": [
+          {
+            "time": 199.96,
+            "penalty": 60,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              2,
+              2,
+              2,
+              50,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 235.39,
+            "penalty": 8,
+            "gates": [
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 45,
+        "firstname": "Paul",
+        "surname": "DAVEY",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Veterans",
+        "runs": [
+          {
+            "time": 188.28,
+            "penalty": 8,
+            "gates": [
+              2,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 154.43,
+            "penalty": 60,
+            "gates": [
+              50,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 46,
+        "firstname": "Matt",
+        "surname": "DALZIEL",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Vintage",
+        "runs": [
+          {
+            "time": 119.18,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 116.86,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 47,
+        "firstname": "Andrew",
+        "surname": "WAKEFIELD",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Vintage",
+        "runs": [
+          {
+            "time": 146.39,
+            "penalty": 12,
+            "gates": [
+              2,
+              2,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 144.66,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 48,
+        "firstname": "John",
+        "surname": "BOROJEVIC",
+        "club": "DCC",
+        "state": "",
+        "age_category": "Vintage",
+        "runs": [
+          {
+            "time": 148.07,
+            "penalty": 6,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 141.74,
+            "penalty": 6,
+            "gates": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 50,
+        "firstname": "Russell",
+        "surname": "HORTON",
+        "club": "TCC",
+        "state": "",
+        "age_category": "Legends",
+        "runs": [
+          {
+            "time": 157.56,
+            "penalty": 6,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 188.67,
+            "penalty": 158,
+            "gates": [
+              0,
+              2,
+              0,
+              0,
+              50,
+              50,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              50,
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 51,
+        "firstname": "Jonathan",
+        "surname": "KNOX",
+        "club": "DCC",
+        "state": "",
+        "age_category": "Legends",
+        "runs": [
+          {
+            "time": 173.83,
+            "penalty": 52,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              50,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 172.45,
+            "penalty": 10,
+            "gates": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 55,
+        "firstname": "Daniel",
+        "surname": "KIPPAX",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U12",
+        "runs": [
+          {
+            "time": 240.23,
+            "penalty": 216,
+            "gates": [
+              2,
+              2,
+              2,
+              0,
+              0,
+              50,
+              0,
+              2,
+              0,
+              2,
+              0,
+              2,
+              50,
+              50,
+              2,
+              50,
+              0,
+              2
+            ]
+          },
+          {
+            "status": "DNF"
+          }
+        ]
+      }
+    ],
+    "C1W": [
+      {
+        "bib": 5,
+        "firstname": "Nia",
+        "surname": "DAVEY",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U12",
+        "runs": [
+          {
+            "time": 188.54,
+            "penalty": 2,
+            "gates": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 201.15,
+            "penalty": 2,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 6,
+        "firstname": "Iona",
+        "surname": "MACQUEEN",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U12",
+        "runs": [
+          {
+            "time": 193.19,
+            "penalty": 8,
+            "gates": [
+              2,
+              2,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 181.03,
+            "penalty": 2,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 9,
+        "firstname": "Lucy",
+        "surname": "CARMICHAEL",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 224.37,
+            "penalty": 62,
+            "gates": [
+              2,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              50,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 203.61,
+            "penalty": 8,
+            "gates": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 10,
+        "firstname": "Mia",
+        "surname": "CARMICHAEL",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 173.35,
+            "penalty": 12,
+            "gates": [
+              2,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 175.74,
+            "penalty": 12,
+            "gates": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              2,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 12,
+        "firstname": "Freja",
+        "surname": "BOOCOCK",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U23",
+        "runs": [
+          {
+            "time": 146.67,
+            "penalty": 2,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 172.58,
+            "penalty": 4,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 13,
+        "firstname": "Claire",
+        "surname": "CLEMENTS",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U23",
+        "runs": [
+          {
+            "time": 135.04,
+            "penalty": 2,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 130.23,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "K1W": [
+      {
+        "bib": 5,
+        "firstname": "Nia",
+        "surname": "DAVEY",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U12",
+        "runs": [
+          {
+            "time": 162.25,
+            "penalty": 54,
+            "gates": [
+              0,
+              0,
+              0,
+              2,
+              50,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 153.72,
+            "penalty": 6,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 6,
+        "firstname": "Iona",
+        "surname": "MACQUEEN",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U12",
+        "runs": [
+          {
+            "time": 160.46,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 150.94,
+            "penalty": 6,
+            "gates": [
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 7,
+        "firstname": "Peggy",
+        "surname": "FOLDER",
+        "club": "TCC",
+        "state": "",
+        "age_category": "U14",
+        "runs": [
+          {
+            "time": 184.74,
+            "penalty": 104,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              50,
+              50,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 211.62,
+            "penalty": 54,
+            "gates": [
+              0,
+              0,
+              0,
+              2,
+              50,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 8,
+        "firstname": "Akiera",
+        "surname": "MARTIN",
+        "club": "TCC",
+        "state": "",
+        "age_category": "U14",
+        "runs": [
+          {
+            "time": 170.4,
+            "penalty": 104,
+            "gates": [
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              50,
+              0,
+              0,
+              50,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 186.23,
+            "penalty": 58,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              50,
+              0,
+              0,
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 9,
+        "firstname": "Lucy",
+        "surname": "CARMICHAEL",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 148.17,
+            "penalty": 54,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              50,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "time": 152.36,
+            "penalty": 4,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 10,
+        "firstname": "Mia",
+        "surname": "CARMICHAEL",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 158.64,
+            "penalty": 114,
+            "gates": [
+              2,
+              0,
+              0,
+              2,
+              50,
+              50,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 147.62,
+            "penalty": 6,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 11,
+        "firstname": "Fin",
+        "surname": "STEPHENSON",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 132.61,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 126.92,
+            "penalty": 2,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 12,
+        "firstname": "Freja",
+        "surname": "BOOCOCK",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U23",
+        "runs": [
+          {
+            "time": 127.72,
+            "penalty": 2,
+            "gates": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 130.61,
+            "penalty": 4,
+            "gates": [
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 13,
+        "firstname": "Claire",
+        "surname": "CLEMENTS",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U23",
+        "runs": [
+          {
+            "time": 115.43,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 115.37,
+            "penalty": 2,
+            "gates": [
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 14,
+        "firstname": "Emily",
+        "surname": "CARTER",
+        "club": "TCC",
+        "state": "",
+        "age_category": "U23",
+        "runs": [
+          {
+            "time": 234.9,
+            "penalty": 10,
+            "gates": [
+              0,
+              2,
+              0,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 187.41,
+            "penalty": 60,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              50,
+              2,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 15,
+        "firstname": "Kate",
+        "surname": "REID",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Masters",
+        "runs": [
+          {
+            "status": "DNS"
+          },
+          {
+            "status": "DNS"
+          }
+        ]
+      },
+      {
+        "bib": 16,
+        "firstname": "Jen",
+        "surname": "BOOCOCK",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Masters",
+        "runs": [
+          {
+            "status": "DNS"
+          },
+          {
+            "status": "DNS"
+          }
+        ]
+      },
+      {
+        "bib": 17,
+        "firstname": "Bronwyn",
+        "surname": "KIMBER",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Veterans",
+        "runs": [
+          {
+            "time": 195.05,
+            "penalty": 12,
+            "gates": [
+              0,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              2,
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          {
+            "time": 312.19,
+            "penalty": 58,
+            "gates": [
+              2,
+              2,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              50,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 56,
+        "firstname": "Sophie",
+        "surname": "KIPPAX",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U16",
+        "runs": [
+          {
+            "time": 186.71,
+            "penalty": 10,
+            "gates": [
+              2,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 181.62,
+            "penalty": 12,
+            "gates": [
+              2,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              2,
+              2,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 58,
+        "firstname": "Viv",
+        "surname": "X",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "Vintage",
+        "runs": [
+          {
+            "time": 177.36,
+            "penalty": 0,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "time": 194.52,
+            "penalty": 4,
+            "gates": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "bib": 59,
+        "firstname": "Olivia",
+        "surname": "Y",
+        "club": "DCC",
+        "state": "TAS",
+        "age_category": "U23",
+        "runs": [
+          {
+            "time": 212.34,
+            "penalty": 224,
+            "gates": [
+              0,
+              2,
+              2,
+              2,
+              50,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              50,
+              50,
+              0,
+              50,
+              2,
+              2
+            ]
+          },
+          {
+            "time": 186.29,
+            "penalty": 266,
+            "gates": [
+              0,
+              2,
+              2,
+              0,
+              0,
+              50,
+              0,
+              2,
+              2,
+              2,
+              0,
+              2,
+              50,
+              50,
+              50,
+              50,
+              2,
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

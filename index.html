@@ -557,10 +557,12 @@ function raceRows(format, entries) {
     return [...byScore(rows.filter(r => r.rank != null)), ...rows.filter(r => r.rank == null)];
   }
 
+  // A run with neither a time nor a status (e.g. an empty 2nd run after a DNS) is shown blank
+  const ran = run => run && (run.status || run.time != null) ? run : null;
   const rows = entries.map(e => {
     const runs = format === 'heats_finals'
-      ? [e.heats[0] || dns, e.heats[1] || dns, e.final || null]
-      : [e.runs[0] || dns, e.runs[1] || dns];
+      ? [e.heats[0] ? ran(e.heats[0]) : dns, e.heats[1] ? ran(e.heats[1]) : dns, ran(e.final)]
+      : [e.runs[0] ? ran(e.runs[0]) : dns, e.runs[1] ? ran(e.runs[1]) : dns];
     const totals = runs.map(runTotal);
     const used = format === 'heats_finals' && totals[2] !== null ? 2 : bestIndex(totals, [0, 1]);
     return { e, runs, totals, used, score: used < 0 ? null : totals[used], rank: null };
@@ -787,7 +789,21 @@ function howLink() {
   }, 'How it works');
 }
 
+// Any error while drawing a view is shown, not left behind the last view drawn
 function render() {
+  try {
+    renderView();
+  } catch (err) {
+    console.error(err);
+    const where = [state.season, state.view === 'race' && state.race, state.view === 'race' && state.picks.race,
+      state.view === 'paddler' && state.paddler].filter(Boolean).join(' ');
+    document.getElementById('subs').hidden = true;
+    document.getElementById('content').replaceChildren(
+      h('p', { class: 'empty' }, `Could not show these results (${err.message}) in ${where}.`));
+  }
+}
+
+function renderView() {
   const paddler = state.view === 'paddler';
   document.getElementById('season').value = state.season;
   document.getElementById('season-control').hidden = paddler;

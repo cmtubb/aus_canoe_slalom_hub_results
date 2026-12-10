@@ -1708,7 +1708,7 @@
             ]
           },
           {
-            "penalty": 0
+            "status": "DNS"
           }
         ]
       },
@@ -2051,7 +2051,7 @@
             "status": "DNS"
           },
           {
-            "penalty": 0
+            "status": "DNS"
           }
         ]
       },
